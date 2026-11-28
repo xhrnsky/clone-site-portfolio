@@ -1,0 +1,817 @@
+{
+  "tadpole": {
+    "title": "Opal Tadpole",
+    "year": "2023",
+    "hero": {
+      "src": "/sites/guglieri/images/V2WBeW5oEUCd9VZjVLK0p4TiKbg.jpg",
+      "ratio": 1.4682,
+      "tabletRatio": 1.4667,
+      "phoneRatio": 1.4672,
+      "radius": 16
+    },
+    "intro": [
+      "Opal Tadpole is the second hardware launch by Opal Camera, the smallest portable webcam ever built.",
+      "As Head of Design at Opal I was responsible for leading our brand work, strategy, product design and marketing efforts towards the launch.",
+      "None of this work would have been possible without the talent and collaboration of the extended Opal team, our dev partner Ingamana, and a small but passionate network of talent  (models, HMU, interior design)."
+    ],
+    "introGap": 0,
+    "credits": [
+      "Design & Creative Direction. Claudio Guglieri",
+      "Photography and 3D. Hugo Ahlberg, Claudio Guglieri",
+      "Opal Leadership. Stefan Solhstrom and Veeraj Chugh",
+      "Development. Ingamana",
+      "Models.  Stephanie Rugeles, Sierra K",
+      "Industrial Design. Akifusa Nakazawa",
+      "Interior Design. Jenna Leigh Langlois"
+    ],
+    "creditSize": "sm",
+    "sections": [
+      {
+        "title": "Lifestyle Photoshoot",
+        "subtitle": "Berkeley, 2023",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/Ap90JeU037YTuOhG9Ac5vkk5L4.jpg",
+                "ratio": 1.4682,
+                "tabletRatio": 1.4667,
+                "phoneRatio": 1.4672
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/aDuwy95olK7UqI3HjtaT59zMJs.jpg",
+                "ratio": 1.5261,
+                "tabletRatio": 1.5253,
+                "phoneRatio": 1.5299
+              },
+              {
+                "src": "/sites/guglieri/images/Osf4Bj82QFmbqPMmepcqbyeo.jpg",
+                "ratio": 1.5261,
+                "tabletRatio": 1.5253,
+                "phoneRatio": 1.5299
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Homepage release",
+        "subtitle": "November 2023",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/x2SS7OEUUntt2NexFLDh59cLrDA.jpg",
+                "ratio": 1.408,
+                "tabletRatio": 1.409,
+                "phoneRatio": 1.4094
+              }
+            ]
+          },
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/FE1UgEwydHnFsdCHBr1bIiT1irk.jpg",
+                "ratio": 1.408,
+                "tabletRatio": 1.409,
+                "phoneRatio": 1.4094
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/5SRfa09ykAXZxBEoDvgOBc30cW8.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/2rK7LQyPz1alSUoaE5Rc0Mefo.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/qps6NnKVHsASfmQ9GMl49EgFDzg.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/pWxwVfg9FIxm5o2yVt7lDHCLpvs.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/cKHDhy04qzejK73DScaKdjAXjM.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.415
+              },
+              {
+                "src": "/sites/guglieri/images/qFGHiWNst8KiHiut1s8IPACtc.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.415
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Studio Photoshoot",
+        "subtitle": "Opal Camera HQ",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/rpheGsgXW8eRc6stGvcEy1rmXk.jpg",
+                "ratio": 1.4682,
+                "tabletRatio": 1.4667,
+                "phoneRatio": 1.4672
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/mIqpJN7KJF8FOZ2ibnIFFbLTE.jpg",
+                "ratio": 1.5261,
+                "tabletRatio": 1.5253,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/QIYGX0d9jVXyDFYrggX0ct6MlI8.jpg",
+                "ratio": 1.5261,
+                "tabletRatio": 1.5253,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Checkout experience",
+        "subtitle": null,
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/Ux2l83AdIHBrfrQxuqUwbBvUcE.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.4378
+              },
+              {
+                "src": "/sites/guglieri/images/19WmCwIsIODe1OF7aPZYNrcH8Q.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.4378
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/pwovT5shb6w6QwoNaTnkYvoOw.png",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/AG6AGgWTt9GNOMuINArxFVcY8.jpg",
+                "ratio": 1.4356,
+                "tabletRatio": 1.4345,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/bslhAY2h9oI5XMeFIr5f9McsiKk.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/hIT2IAeGbqOwvGEgZzUGgJQl3fk.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Box Concepts",
+        "subtitle": "Packaging",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/tLhuiXpCEIagwvR9lQgKvLT6CM.jpg",
+                "ratio": 1.5422,
+                "tabletRatio": 1.5414,
+                "phoneRatio": 1.5431
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/amhylouVVO6EsZhgTvEPkKi6U.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/laMhtIYItMUkyGa922bnekmX1I.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 4,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/XlyETXkY302xnEZX5WVbNX3lJkY.jpg",
+                "ratio": 1.0387,
+                "tabletRatio": 1.0346,
+                "phoneRatio": 1.0347
+              },
+              {
+                "src": "/sites/guglieri/images/cV8fovi0RhtH07cgAHjnzsxMPw.webp",
+                "ratio": 1.0387,
+                "tabletRatio": 1.0346,
+                "phoneRatio": 1.0347
+              },
+              {
+                "src": "/sites/guglieri/images/sJEVFtVgLDplKqJl9pldelmD19M.jpg",
+                "ratio": 1.0387,
+                "tabletRatio": 1.0346,
+                "phoneRatio": 1.0347
+              },
+              {
+                "src": "/sites/guglieri/images/V1GCoFTaVAoMYYZB8XyuEojmiw.jpg",
+                "ratio": 1.0387,
+                "tabletRatio": 1.0346,
+                "phoneRatio": 1.0347
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Homepage",
+        "subtitle": "Valentine's Day",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/HINlA7y7ZwxGiTpUCfbx6PUMzX0.jpg",
+                "ratio": 1.0225,
+                "tabletRatio": 1.0222,
+                "phoneRatio": 1.0229
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Homepage",
+        "subtitle": "Launch Day",
+        "subtitleRight": "Teaser",
+        "rows": [
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/5s32hAxSSJAUNmXOgFyh91Alwo.jpg",
+                "ratio": 1.1779,
+                "tabletRatio": 1.1756,
+                "phoneRatio": 1.1776
+              },
+              {
+                "src": "/sites/guglieri/images/gkWjF3C72qLhI5V62fpJW61XPA.jpg",
+                "ratio": 1.1779,
+                "tabletRatio": 1.1756,
+                "phoneRatio": 1.1776
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Behind the Scenes",
+        "subtitle": "Sketching, concepting, shooting, developing…",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 8,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/I6fwT9bIm9nYd0uejtfgOkH3Yk.jpg",
+                "ratio": 1.4682,
+                "tabletRatio": 1.4667,
+                "phoneRatio": 1.4672
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bottomGap": 79,
+    "next": {
+      "label": "Composer",
+      "href": "/work/composer",
+      "image": "/sites/guglieri/images/4ub2wh0T2r3wWjPBbCLAgpD00o.webp",
+      "theme": "dark"
+    }
+  },
+  "composer": {
+    "title": "Opal Composer",
+    "year": "2023",
+    "hero": {
+      "src": "/sites/guglieri/images/nUKDKpy1WHiFCFMEvpne3NR74Y4.jpg",
+      "ratio": 1.7622,
+      "tabletRatio": 1.76,
+      "phoneRatio": 1.7635,
+      "radius": 0
+    },
+    "intro": [
+      "Composer is the companion app for all Opal Cameras. It allows you to customize your view and tune your settings.",
+      "As Head of Design at Opal I was responsible for leading our strategy, product design and marketing efforts for this app. None of this work would have been possible without the talent and collaboration of the extended Opal dev team and small network of talented individuals who helped with some of the 3D renders and motion."
+    ],
+    "introGap": 0,
+    "credits": [
+      "Design and Creative Direction. Claudio Guglieri",
+      "Design. Claudio Guglieri, Krijn Rijshouwer",
+      "Motion.  Luka Primorac, Philippe Vendrolini.",
+      "3D. Hugo Ahlberg",
+      "Opal Leadership. Stefan Solhstrom and Veeraj Chugh"
+    ],
+    "creditSize": "sm",
+    "sections": [
+      {
+        "title": "Onboarding experience",
+        "subtitle": "Install, assemble, and learn.",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/OVZSnXWfvacYGSQI0J7mypKtMFM.jpg",
+                "ratio": 1.7778,
+                "tabletRatio": 1.7794,
+                "phoneRatio": 1.7811
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/gBsgETAFLw8BwaTMHVWui67HDg4.jpg",
+                "ratio": 1.5032,
+                "tabletRatio": 1.5016,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/HSNk8s1M8gpYomp0xTcZv6dOI.jpg",
+                "ratio": 1.5032,
+                "tabletRatio": 1.5016,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Components",
+        "subtitle": null,
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/10iSNWslD5BeqPmz59rsbkW6y0k.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/s5VhnSHgr59Aea75O0hjfQMY.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/50IPnzxxAD6gEabHOenc3XoyWk.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/As8VkQmK7OilHokm1K58G5HnSI.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/kzX0V9jqE6mq5QeE4NEJn7ufjk.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/vZxDYRraQiNwCdTKAP1LXQ8ikc.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Marketing Material",
+        "subtitle": "Feature modules for website",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/QklDBgf0Ws8AFVGtOP07tBHPM.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/3Gtj41BoBkG58hQ7KlhSpw5Of0.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/MEDal6SjERKLDBFLB24kIt7yS4s.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/vJttcTF7WGnCo32boSLcARiDBUo.webp",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/kdF0NyQ54xnGDNadjpm0Enkc0c8.webp",
+                "ratio": 1.3048,
+                "tabletRatio": 1.3027,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/v45AG94dpLD3KjwQQAosdan0.jpg",
+                "ratio": 1.3048,
+                "tabletRatio": 1.3027,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Marketing Material",
+        "subtitle": "Internal posters",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/l8Ts2fwgkkt0eSQqnrytQftxDg.jpg",
+                "ratio": 1.5156,
+                "tabletRatio": 1.5149,
+                "phoneRatio": 1.5169
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bottomGap": 79,
+    "next": {
+      "label": "Opal Camera",
+      "href": "/work/opalcamera",
+      "image": "/sites/guglieri/images/Vf4ELsXvWvG85Y8VddHMUfRFYHk.jpg",
+      "theme": "dark"
+    }
+  },
+  "opalcamera": {
+    "title": "Opal Camera",
+    "year": "2023",
+    "hero": {
+      "src": "/sites/guglieri/images/YGME4UNotd37IF4qFTlU37ItJJY.jpg",
+      "ratio": 1.6221,
+      "tabletRatio": 1.6214,
+      "phoneRatio": 0.5967,
+      "radius": 16
+    },
+    "intro": [
+      "I joined Opal back in 2022.  With their first camera starting to roll out to the market, Opal was at a point where it needed to transition from stealth mode and establish itself. This was the moment to humbly and broadly share their philosophy, the people behind the company, and the beliefs that guided them to release a webcam and enter a market that had long been neglected.",
+      "Both founders shared a deep obsession with good design. That obsession was a big reason the C1 resonated so strongly. It struck a chord. It brought care and quality to a market full of cheap, plastic, subpar cameras.",
+      "That love for design quickly shaped everything in our new office—from books to testing devices, old and new, CRT screens,  devices from Sony’s golden era mixed with the latest tech releases. A messy space worth visiting. It all came together to shape an environment that admired and cared for the design of everyday things.",
+      "My role as Head of Design was not to reinvent that culture, but to listen to it. To understand the beliefs, the small signals, formalize that culture, define what we should care about and channel that into our next set of products, both software and hardware, and our coms.",
+      "What follows is a compilation of some small moments that shaped Opal and happened in between the big launches."
+    ],
+    "introGap": 20,
+    "credits": [
+      "Head of Design. Claudio Guglieri",
+      "3D, Video and Photography. Hugo Ahlberg",
+      "Opal Leadership. Stefan Solhstrom and Veeraj Chugh as themselves."
+    ],
+    "creditSize": "md",
+    "sections": [
+      {
+        "title": "C1 Photoshoot",
+        "subtitle": "Berkeley, California",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/1m8XEZ2Iq9uT9qG9jkJL9xcQ8.jpg",
+                "ratio": 1.6449,
+                "tabletRatio": 1.6463,
+                "phoneRatio": 1.6422
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/Vf4ELsXvWvG85Y8VddHMUfRFYHk.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/XErtM47go31VpCoV0ZHY9wUI.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/tyDio34YRZ9z90pw5CU2xrX1ctg.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/Q4qZVdOm16FZjsuRAzqwtUQaXQ.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "C1 Website",
+        "subtitle": "Developed with Aristide Benoist",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/dTVpskKz9OZUL9r1gnrVyY4Rmww.jpg",
+                "ratio": 1.5156,
+                "tabletRatio": 1.5149,
+                "phoneRatio": 1.5169
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/1V06bkWJH5iL9mlG2smCrC1a4k.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/bbsXq6azJZPxGSB1kS28eMQsls.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/eNwbgL3E71k3KfsFyCwUH2L5NvY.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/blPP5BsfwzxQIHbg6kSlqbIUA.jpg",
+                "ratio": 1.5129,
+                "tabletRatio": 1.511,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "C1 Website",
+        "subtitle": "Developed with Aristide Benoist",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/PBDpmsPbUaOOKE16vHu6Oi4pb6I.jpg",
+                "ratio": 1.2662,
+                "tabletRatio": 1.2654,
+                "phoneRatio": 1.265
+              }
+            ]
+          },
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/u7r2rfBkt2g4IZxxhix9p9c8.jpg",
+                "ratio": 1.2764,
+                "tabletRatio": 1.2751,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/aIZxXIjGbwaRh6rSfrlG80064F0.jpg",
+                "ratio": 1.2764,
+                "tabletRatio": 1.2751,
+                "phoneRatio": 1.5105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Opal Camera Media Kit",
+        "subtitle": "Downloadable PDF",
+        "subtitleRight": null,
+        "rows": [
+          {
+            "cols": 2,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/fucNG4mGgJe2qNokMJrwK37Vu4.jpg",
+                "ratio": 1.5032,
+                "tabletRatio": 1.5016,
+                "phoneRatio": 1.5105
+              },
+              {
+                "src": "/sites/guglieri/images/lmttY4x4M4ybeDitAhPCsCxAiHM.jpg",
+                "ratio": 1.5032,
+                "tabletRatio": 1.5016,
+                "phoneRatio": 1.5105
+              }
+            ]
+          },
+          {
+            "cols": 1,
+            "radius": 16,
+            "items": [
+              {
+                "src": "/sites/guglieri/images/UhMvlVvR8ZS3U4abTR5co8HStDk.jpg",
+                "ratio": 1.6449,
+                "tabletRatio": 1.6463,
+                "phoneRatio": 1.6422
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bottomGap": 15,
+    "next": {
+      "label": "Talks.",
+      "href": "/work",
+      "image": "/sites/guglieri/images/V0H0vkRo8mCS0Iix5rcLeDFE.jpg",
+      "theme": "dark"
+    }
+  }
+}

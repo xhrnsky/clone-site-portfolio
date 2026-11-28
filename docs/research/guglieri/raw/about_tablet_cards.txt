@@ -1,0 +1,8 @@
+# About page card tile sizes at 1000px (source), by entry. Format: company width x height
+Opal Camera Inc. 159x158
+Independent 159x164
+Huge Inc. 159x158
+Microsoft 160x160
+Elephant 160x160
+Fantasy Interactive 159x164
+B-Reel 155x163

@@ -1,0 +1,438 @@
+/* guglieri.com clone — fonts, tokens and type scale.
+   Breakpoints mirror the Framer source: phone <810, tablet 810–1199, desktop ≥1200. */
+
+@font-face {
+  font-family: "Raveo Variable";
+  src: url("/sites/guglieri/fonts/raveo-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Display";
+  src: url("/sites/guglieri/fonts/inter-display-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070,
+    U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.gg {
+  --gg-ink: #111111;
+  --gg-black: #000000;
+  --gg-faint: #cfcfcf;
+  --gg-ghost: #d1d3d6;
+  --gg-muted: #868686;
+  --gg-tile: #f0f0f0;
+  --gg-line: #f0f0f0;
+  --gg-yellow: #ffdb00;
+  --gg-gutter: 16px;
+
+  background: #fff;
+  color: var(--gg-ink);
+  font-family: "Raveo Variable", "Raveo Variable Placeholder", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 1000;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-variation-settings: "opsz" 32, "wght" 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+/* ---- type styles (phone first) ---- */
+.gg-t-header {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.4px;
+  font-variation-settings: "opsz" 30, "wght" 450;
+}
+.gg-t-name {
+  font-size: 16px;
+  line-height: 22.4px;
+  letter-spacing: -0.32px;
+  font-variation-settings: "opsz" 22, "wght" 400;
+}
+.gg-t-lede {
+  font-size: 16px;
+  line-height: 22.4px;
+  letter-spacing: -0.32px;
+  font-variation-settings: "opsz" 22, "wght" 400;
+}
+.gg-t-clock {
+  font-family: "Inter Display", "Inter Display Placeholder", ui-sans-serif, sans-serif;
+  font-variation-settings: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: -1.76px;
+}
+.gg-t-nav {
+  font-size: 14px;
+  line-height: 22.4px;
+  letter-spacing: -0.28px;
+  font-variation-settings: "opsz" 14, "wght" 550;
+}
+.gg-t-display {
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -1.6px;
+  font-variation-settings: "opsz" 32, "wght" 800;
+}
+.gg-t-h2 {
+  font-size: 22px;
+  line-height: 26.4px;
+  letter-spacing: -0.44px;
+  font-variation-settings: "opsz" 32, "wght" 800;
+}
+.gg-t-intro {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.4px;
+  font-variation-settings: "opsz" 32, "wght" 400;
+}
+.gg-t-credits {
+  font-size: 12px;
+  line-height: 19.2px;
+  letter-spacing: -0.24px;
+  font-variation-settings: "opsz" 32, "wght" 450;
+}
+.gg-t-label {
+  font-size: 10px;
+  line-height: 12px;
+  font-variation-settings: "opsz" 14, "wght" 700;
+}
+.gg-t-sublabel {
+  font-size: 10px;
+  line-height: 12px;
+  font-variation-settings: "opsz" 26, "wght" 500;
+}
+.gg-t-contact {
+  font-size: 24px;
+  line-height: 28.8px;
+  letter-spacing: -0.48px;
+  font-variation-settings: "opsz" 32, "wght" 400;
+}
+.gg-t-social {
+  font-size: 24px;
+  line-height: 28.8px;
+  letter-spacing: -0.48px;
+  font-variation-settings: "opsz" 25, "wght" 800;
+}
+.gg-t-next {
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -1.6px;
+  font-variation-settings: "opsz" 32, "wght" 400;
+}
+.gg-t-next-strong {
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -1.6px;
+  font-variation-settings: "opsz" 32, "wght" 800;
+}
+.gg-t-section {
+  font-size: 24px;
+  line-height: 28.8px;
+  letter-spacing: -0.48px;
+  font-variation-settings: "opsz" 32, "wght" 400;
+}
+.gg-t-company {
+  font-size: 16px;
+  line-height: 22.4px;
+  letter-spacing: -0.32px;
+  font-variation-settings: "opsz" 14, "wght" 600;
+}
+.gg-t-role {
+  font-size: 10px;
+  line-height: 12px;
+  font-variation-settings: "opsz" 26, "wght" 500;
+}
+.gg-t-body {
+  font-size: 16px;
+  line-height: 22.4px;
+  letter-spacing: -0.32px;
+  font-variation-settings: "opsz" 22, "wght" 400;
+}
+.gg-t-pill {
+  font-size: 12px;
+  line-height: 14.4px;
+  font-variation-settings: "opsz" 14, "wght" 700;
+}
+.gg-t-menu {
+  font-size: 48px;
+  line-height: 68px;
+  letter-spacing: -1.92px;
+  font-variation-settings: "opsz" 32, "wght" 800;
+}
+.gg-t-menu-social {
+  font-size: 22px;
+  line-height: 26.4px;
+  letter-spacing: -0.44px;
+  font-variation-settings: "opsz" 24, "wght" 450;
+}
+
+@media (min-width: 810px) {
+  .gg-t-name {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.4px;
+    font-variation-settings: "opsz" 30, "wght" 450;
+  }
+  .gg-t-lede {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.4px;
+    font-variation-settings: "opsz" 30, "wght" 450;
+  }
+  .gg-t-display {
+    font-size: 48px;
+    line-height: 52px;
+    letter-spacing: -1.92px;
+  }
+  .gg-t-h2 {
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: -0.64px;
+  }
+  .gg-t-credits {
+    font-size: 14px;
+    line-height: 22.4px;
+    letter-spacing: -0.28px;
+  }
+  .gg-t-contact,
+  .gg-t-social {
+    font-size: 28px;
+    line-height: 33.6px;
+    letter-spacing: -0.56px;
+  }
+  .gg-t-next,
+  .gg-t-next-strong {
+    font-size: 48px;
+    line-height: 52px;
+    letter-spacing: -1.92px;
+  }
+  .gg-t-section {
+    font-size: 28px;
+    line-height: 33.6px;
+    letter-spacing: -0.56px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .gg-t-name,
+  .gg-t-header,
+  .gg-t-lede {
+    font-size: 22px;
+    line-height: 26px;
+    letter-spacing: -0.44px;
+    font-variation-settings: "opsz" 30, "wght" 450;
+  }
+  .gg-t-display {
+    font-size: 64px;
+    line-height: 68px;
+    letter-spacing: -2.56px;
+  }
+  .gg-t-h2 {
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.8px;
+  }
+  .gg-t-intro {
+    font-size: 28px;
+    line-height: 36.4px;
+    letter-spacing: -0.56px;
+  }
+  .gg-t-label {
+    font-size: 12px;
+    line-height: 14.4px;
+  }
+  .gg-t-sublabel {
+    font-size: 12px;
+    line-height: 14.4px;
+  }
+  .gg-t-contact,
+  .gg-t-social {
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: -0.64px;
+  }
+  .gg-t-next {
+    font-size: 64px;
+    line-height: 64px;
+    letter-spacing: -2.56px;
+  }
+  .gg-t-next-strong {
+    font-size: 64px;
+    line-height: 68px;
+    letter-spacing: -2.56px;
+  }
+  .gg-t-section {
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: -0.64px;
+  }
+  .gg-t-company,
+  .gg-t-body {
+    font-size: 18px;
+    line-height: 25.2px;
+    letter-spacing: -0.36px;
+  }
+  .gg-t-role {
+    font-size: 12px;
+    line-height: 14.4px;
+  }
+  .gg-t-credits-md {
+    font-size: 16px;
+    letter-spacing: -0.32px;
+  }
+}
+
+/* ---- motion (measured on the source) ---- */
+.gg {
+  /* Framer spring: stiffness 400, damping 30, mass 1 (settles in ~0.5s, ~3% overshoot). */
+  --gg-spring: linear(0, 0.0275, 0.0969, 0.1914, 0.2982, 0.4081, 0.5143, 0.6124, 0.7, 0.7757, 0.8394, 0.8915, 0.9329,
+    0.9649, 0.9886, 1.0056, 1.0169, 1.0239, 1.0274, 1.0284, 1.0276, 1.0256, 1.0229, 1.0199, 1.0168, 1.0138, 1.011,
+    1.0085, 1.0064, 1.0046, 1.0031, 1.0019, 1.001, 1.0003, 0.9998, 0.9995, 0.9993, 0.9992, 0.9992, 0.9992, 1);
+}
+
+.gg-t-badge {
+  font-size: 9px;
+  line-height: 10.8px;
+  font-variation-settings: "opsz" 14, "wght" 700;
+}
+
+/* Hero statements fade in word by word on load. */
+@keyframes gg-appear {
+  from {
+    opacity: 0.001;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.gg-appear {
+  animation: gg-appear 500ms var(--gg-spring) var(--gg-appear-delay, 0s) both;
+}
+
+/* Magnetic layers (cards, nav); the transform itself is set from pointer position. */
+.gg-magnet {
+  transition:
+    transform 500ms var(--gg-spring),
+    opacity 500ms var(--gg-spring),
+    background-color 200ms ease;
+  will-change: transform;
+}
+.gg-tile-link:hover .gg-tile .gg-magnet {
+  opacity: 0.9;
+}
+
+/* About cards that open a case study show a pill on hover (no fade on the source). */
+.gg-badge {
+  visibility: hidden;
+}
+.gg-tile-link:hover .gg-badge,
+.gg-tile-link:focus-visible .gg-badge {
+  visibility: visible;
+}
+
+/* Nav: instant colour change plus a faint tint behind the moving pill. */
+a:hover > span > .gg-nav-pill,
+a:focus-visible > span > .gg-nav-pill {
+  color: var(--gg-ink);
+  background-color: rgba(17, 17, 17, 0.03);
+}
+
+/* Next footer: the image rests at 102% and settles to 100% while dimming on hover. */
+.gg-next-img {
+  transform: scale(1.02);
+  transition:
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 300ms ease;
+}
+.gg-next:hover .gg-next-img,
+.gg-next:focus-visible .gg-next-img {
+  transform: scale(1);
+  opacity: 0.6;
+}
+
+/* Page transition: the new page wipes in left → right over the old one (Framer view transition). */
+@property --gg-wipe {
+  syntax: "<number>";
+  initial-value: 0;
+  inherits: false;
+}
+@keyframes gg-vt-hold {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes gg-vt-wipe {
+  from {
+    --gg-wipe: 0;
+  }
+  to {
+    --gg-wipe: 1;
+  }
+}
+::view-transition-old(root) {
+  animation: gg-vt-hold 200ms cubic-bezier(0.27, 0, 0.51, 1) both;
+  mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+  animation: gg-vt-wipe 400ms cubic-bezier(0.27, 0, 0.51, 1) both;
+  mix-blend-mode: normal;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    #000 calc(-100% + 200% * var(--gg-wipe)),
+    transparent calc(200% * var(--gg-wipe))
+  );
+  mask-image: linear-gradient(90deg, #000 calc(-100% + 200% * var(--gg-wipe)), transparent calc(200% * var(--gg-wipe)));
+}
+
+/* ---- mobile menu ---- */
+.gg-menu-overlay {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 200ms ease,
+    visibility 0s linear 200ms;
+}
+.gg-menu-overlay[data-open="true"] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 200ms ease,
+    visibility 0s;
+}
+.gg-menu-content {
+  opacity: 0.85;
+  transform: translateX(30px) scale(0.99);
+  transition:
+    transform 420ms cubic-bezier(0.3, 1.3, 0.6, 1),
+    opacity 300ms ease;
+}
+.gg-menu-overlay[data-open="true"] .gg-menu-content {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gg-magnet,
+  .gg-next-img,
+  .gg-menu-overlay,
+  .gg-menu-content {
+    transition: none;
+  }
+  .gg-appear {
+    animation: none;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
