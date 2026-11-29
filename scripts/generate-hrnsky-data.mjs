@@ -1,12 +1,12 @@
-// Generates src/components/sites/guglieri/data/case-studies.generated.json from
-// the DOM evidence captured in docs/research/guglieri/raw. Re-run after re-capturing.
+// Generates src/components/sites/hrnsky/data/case-studies.generated.json from
+// the DOM evidence captured in docs/research/hrnsky/raw. Re-run after re-capturing.
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-const rawDir = path.join(root, "docs/research/guglieri/raw");
-const assets = JSON.parse(fs.readFileSync(path.join(root, "docs/research/guglieri/asset-map.json"), "utf8"));
+const rawDir = path.join(root, "docs/research/hrnsky/raw");
+const assets = JSON.parse(fs.readFileSync(path.join(root, "docs/research/hrnsky/asset-map.json"), "utf8"));
 
 // Only links between the rebuilt pages are kept; external and unbuilt targets become "".
 const LOCAL_PAGES = { about: "/about", work: "/", tadpole: "/work/tadpole", composer: "/work/composer", opalcamera: "/work/opalcamera" };
@@ -129,7 +129,7 @@ const out = {
   composer: caseStudy("work_composer.json"),
   opalcamera: caseStudy("work_opalcamera.json"),
 };
-const dest = path.join(root, "src/components/sites/guglieri/data/case-studies.generated.json");
+const dest = path.join(root, "src/components/sites/hrnsky/data/case-studies.generated.json");
 fs.mkdirSync(path.dirname(dest), { recursive: true });
 fs.writeFileSync(dest, JSON.stringify(out, null, 2));
 // ---------- /work cards ----------

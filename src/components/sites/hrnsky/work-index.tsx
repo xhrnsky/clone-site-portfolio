@@ -13,7 +13,7 @@ function Idea() {
         <Em>idea</Em>
       </Appear>
       <Image
-        src="/sites/guglieri/images/Fezn3nhoJcnMIOjfNb7rJDFENc.webp"
+        src="/sites/hrnsky/images/Fezn3nhoJcnMIOjfNb7rJDFENc.webp"
         alt=""
         width={187}
         height={132}

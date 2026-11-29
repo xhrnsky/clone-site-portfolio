@@ -79,7 +79,7 @@ export function MagnetLabel({ className, children }: { className?: string; child
 
 /*
  * Page transition, as on the source: Framer wraps client navigation in
- * `document.startViewTransition` and wipes the new page in over the old one (CSS in guglieri.css).
+ * `document.startViewTransition` and wipes the new page in over the old one (CSS in hrnsky.css).
  * React's <ViewTransition> skips the root snapshot when only boundary content changes, so the
  * transition is driven by hand: the callback resolves once the destination route has committed.
  */

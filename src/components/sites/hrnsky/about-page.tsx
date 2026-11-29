@@ -8,7 +8,7 @@ import { WorkCard } from "./work-card";
 function GoldenGate() {
   return (
     <Image
-      src="/sites/guglieri/images/N8mFr4U5E9C2xU5TKcXoyf6Fo.svg"
+      src="/sites/hrnsky/images/N8mFr4U5E9C2xU5TKcXoyf6Fo.svg"
       alt="Golden Gate Bridge"
       width={85}
       height={73}
@@ -64,7 +64,7 @@ export function AboutPage() {
     <main>
       <HeroStatement>
         {/* Per-word delays copied from the source's appear animations. */}
-        <AppearWords text="Claudio is a" delays={[0.1, 0.3, 0.35]} />{" "}
+        <AppearWords text="Tomas is a" delays={[0.1, 0.3, 0.35]} />{" "}
         <Em>
           <Appear delay={0.4}>designer,</Appear>
         </Em>{" "}
@@ -80,12 +80,12 @@ export function AboutPage() {
 
       <div className="grid grid-cols-1 gap-1 px-4 min-[810px]:grid-cols-2">
         <div className="relative hidden aspect-[482/540] overflow-hidden rounded-2xl min-[810px]:block min-[1200px]:aspect-[702/723]">
-          <Image src={heroLeft} alt="Claudio Guglieri at work" fill sizes="50vw" preload className="object-cover" />
+          <Image src={heroLeft} alt="Tomas Harensky at work" fill sizes="50vw" preload className="object-cover" />
         </div>
         <div className="relative aspect-[358/630] overflow-hidden rounded-2xl min-[810px]:aspect-[482/540] min-[1200px]:aspect-[702/723]">
           <Image
             src={heroRight}
-            alt="Portrait of Claudio Guglieri"
+            alt="Portrait of Tomas Harensky"
             fill
             sizes="(min-width: 810px) 50vw, 100vw"
             preload

@@ -1,14 +1,14 @@
-// Downloads the images, fonts, and SVGs used by the guglieri.com clone.
-// Usage: node scripts/download-guglieri-assets.mjs
-// Reads DOM evidence from docs/research/guglieri/raw/*.json and writes
-// public/sites/guglieri/** plus docs/research/guglieri/asset-map.json.
+// Downloads the images, fonts, and SVGs used by the hrnsky.com clone.
+// Usage: node scripts/download-hrnsky-assets.mjs
+// Reads DOM evidence from docs/research/hrnsky/raw/*.json and writes
+// public/sites/hrnsky/** plus docs/research/hrnsky/asset-map.json.
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-const rawDir = path.join(root, "docs/research/guglieri/raw");
-const outDir = path.join(root, "public/sites/guglieri");
+const rawDir = path.join(root, "docs/research/hrnsky/raw");
+const outDir = path.join(root, "public/sites/hrnsky");
 fs.mkdirSync(path.join(outDir, "images"), { recursive: true });
 fs.mkdirSync(path.join(outDir, "fonts"), { recursive: true });
 fs.mkdirSync(path.join(outDir, "svg"), { recursive: true });
@@ -111,5 +111,5 @@ svgs.logos.forEach((l, i) => {
   manifest.svg[`logo-${i}`] = { src: "/" + path.relative(path.join(root, "public"), file), name: l.name, w: l.w, h: l.h };
 });
 
-fs.writeFileSync(path.join(root, "docs/research/guglieri/asset-map.json"), JSON.stringify(manifest, null, 2));
+fs.writeFileSync(path.join(root, "docs/research/hrnsky/asset-map.json"), JSON.stringify(manifest, null, 2));
 console.log("fonts", Object.keys(manifest.fonts).length, "svg", Object.keys(manifest.svg).length);

@@ -23,7 +23,7 @@ export function SiteHeader() {
       >
         <div className="flex flex-col gap-4 pb-6 min-[810px]:flex-row min-[810px]:gap-0 min-[810px]:pb-[46px]">
           <div className="min-[810px]:w-1/2">
-            <p className="gg-t-name text-[var(--gg-ink)]">Claudio Guglieri</p>
+            <p className="gg-t-name text-[var(--gg-ink)]">Tomas Harensky</p>
             <p className="gg-t-header text-[var(--gg-faint)]">
               Local time — <LocalTime /> San Francisco, CA.
             </p>

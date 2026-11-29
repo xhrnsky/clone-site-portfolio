@@ -8,7 +8,7 @@
       "h": 26,
       "op": 1,
       "t": "T",
-      "txt": "Claudio Guglieri",
+      "txt": "Tomas Harensky",
       "fs": "22px",
       "ff": "\"Raveo Variable Variable\"",
       "fv": "\"opsz\" 30, \"wght\" 450",
@@ -212,7 +212,7 @@
       "h": 68,
       "op": 1,
       "t": "T",
-      "txt": "Claudio",
+      "txt": "Tomas",
       "fs": "64px",
       "ff": "\"Raveo Variable Variable\"",
       "fv": "\"opsz\" 32, \"wght\" 800",
@@ -458,7 +458,7 @@
       "ls": "-0.64px",
       "c": "rgb(0, 0, 0)",
       "href": "",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 717,
@@ -467,7 +467,7 @@
       "h": 146,
       "op": 1,
       "t": "T",
-      "txt": "Claudio is a designer and lecturer based in San Francisco, California. His work spans software, hardware, web, motion, 3D, physical installations, and emerging interfaces—always with a focus on building coherent brand experiences.",
+      "txt": "Tomas is a designer and lecturer based in San Francisco, California. His work spans software, hardware, web, motion, 3D, physical installations, and emerging interfaces—always with a focus on building coherent brand experiences.",
       "fs": "28px",
       "ff": "\"Raveo Variable Variable\"",
       "fv": "\"opsz\" 32, \"wght\" 400",
@@ -475,7 +475,7 @@
       "ls": "-0.56px",
       "c": "rgb(17, 17, 17)",
       "href": "",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 717,
@@ -492,7 +492,7 @@
       "ls": "-0.56px",
       "c": "rgb(17, 17, 17)",
       "href": "",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 717,
@@ -501,7 +501,7 @@
       "h": 146,
       "op": 1,
       "t": "T",
-      "txt": "Throughout his career, Claudio has worked across nearly every vertical—gaming, healthcare, entertainment, and finance—gaining a broad perspective on the principles, essentials, and pitfalls of interactive design.",
+      "txt": "Throughout his career, Tomas has worked across nearly every vertical—gaming, healthcare, entertainment, and finance—gaining a broad perspective on the principles, essentials, and pitfalls of interactive design.",
       "fs": "28px",
       "ff": "\"Raveo Variable Variable\"",
       "fv": "\"opsz\" 32, \"wght\" 400",
@@ -509,7 +509,7 @@
       "ls": "-0.56px",
       "c": "rgb(17, 17, 17)",
       "href": "",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 717,
@@ -518,7 +518,7 @@
       "h": 109,
       "op": 1,
       "t": "T",
-      "txt": "Beyond his professional work, Claudio is known for his deep love for design, his leadership, and his contributions to the community through lectures and writing.",
+      "txt": "Beyond his professional work, Tomas is known for his deep love for design, his leadership, and his contributions to the community through lectures and writing.",
       "fs": "28px",
       "ff": "\"Raveo Variable Variable\"",
       "fv": "\"opsz\" 32, \"wght\" 400",
@@ -526,7 +526,7 @@
       "ls": "-0.56px",
       "c": "rgb(17, 17, 17)",
       "href": "",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 16,
@@ -543,7 +543,7 @@
       "ls": "-0.64px",
       "c": "rgb(0, 0, 0)",
       "href": "",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 720,
@@ -3194,14 +3194,14 @@
       "h": 38,
       "op": 1,
       "t": "T",
-      "txt": "claudio@guglieri.com",
+      "txt": "tomas@hrnsky.com",
       "fs": "32px",
       "ff": "\"Raveo Variable Variable\"",
       "fv": "\"opsz\" 32, \"wght\" 400",
       "lh": "38.4px",
       "ls": "-0.64px",
       "c": "rgba(17, 17, 17, 0.3)",
-      "href": "mailto:claudio@guglieri.com",
+      "href": "mailto:tomas@hrnsky.com",
       "name": "Variant 1"
     },
     {
@@ -3218,7 +3218,7 @@
       "lh": "38.4px",
       "ls": "-0.64px",
       "c": "rgb(17, 17, 17)",
-      "href": "https://twitter.com/claudioguglieri",
+      "href": "https://twitter.com/tomasharensky",
       "name": "Variant 1"
     },
     {
@@ -3235,7 +3235,7 @@
       "lh": "38.4px",
       "ls": "-0.64px",
       "c": "rgb(17, 17, 17)",
-      "href": "https://instagram.com/guglieri.live",
+      "href": "https://instagram.com/hrnsky.live",
       "name": "Variant 1"
     },
     {
@@ -3252,7 +3252,7 @@
       "lh": "38.4px",
       "ls": "-0.64px",
       "c": "rgb(17, 17, 17)",
-      "href": "https://www.linkedin.com/in/claudioguglieri/",
+      "href": "https://www.linkedin.com/in/tomasharensky/",
       "name": "Variant 1"
     },
     {
@@ -3270,7 +3270,7 @@
       "ls": "-2.56px",
       "c": "rgba(17, 17, 17, 0.3)",
       "href": "./work",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": 233,
@@ -3287,7 +3287,7 @@
       "ls": "-2.56px",
       "c": "rgb(17, 17, 17)",
       "href": "./work",
-      "name": "Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
+      "name": "Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences."
     },
     {
       "x": -14,

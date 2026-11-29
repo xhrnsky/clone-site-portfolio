@@ -1,15 +1,15 @@
-# guglieri.com — page brief
+# hrnsky.com — page brief
 
-Source: Framer site (published Nov 14 2026). No Lenis/smooth scroll, no videos. Evidence: `raw/*.json` (DOM extraction at 1440), `asset-map.json`, screenshots in `docs/design-references/guglieri/`.
+Source: Framer site (published Nov 14 2026). No Lenis/smooth scroll, no videos. Evidence: `raw/*.json` (DOM extraction at 1440), `asset-map.json`, screenshots in `docs/design-references/hrnsky/`.
 
 ## Route map
 | Source | Local | Files |
 |---|---|---|
-| https://guglieri.com/work | `/work` | `src/app/work/page.tsx`, `components/sites/guglieri/work-index.tsx` |
-| https://guglieri.com/work/tadpole | `/work/tadpole` | `src/app/work/[slug]/page.tsx` + `case-study.tsx` |
-| https://guglieri.com/work/composer | `/work/composer` | same |
-| https://guglieri.com/work/opalcamera | `/work/opalcamera` | same |
-| https://guglieri.com/about | `/about` | `src/app/about/page.tsx`, `about-page.tsx` |
+| https://hrnsky.com/work | `/work` | `src/app/work/page.tsx`, `components/sites/hrnsky/work-index.tsx` |
+| https://hrnsky.com/work/tadpole | `/work/tadpole` | `src/app/work/[slug]/page.tsx` + `case-study.tsx` |
+| https://hrnsky.com/work/composer | `/work/composer` | same |
+| https://hrnsky.com/work/opalcamera | `/work/opalcamera` | same |
+| https://hrnsky.com/about | `/about` | `src/app/about/page.tsx`, `about-page.tsx` |
 | `/` (template homepage) | redirects to `/work` (source `/` is NEW, out of scope) |
 
 Out-of-scope links stay on source: `/` (NEW), `/feed`, `/talks`, `/press`, `/downloads`, Localfonts.
@@ -46,9 +46,9 @@ Sections: "Case studies" (display size), 3 cards (cols 3/2/1), "Personal project
 Title (display) right col + year right-aligned (#ccc 22px). Hero full-width image radius 16 (composer: 0). Intro paragraphs right col; credits beneath (gap ~40). Sections: label (title bold, subtitle grey) then rows of 1/2/4 images with fixed aspect, gap 4, radius 16, 36px between sections. Phone: all tiles 1 column.
 
 ## /about
-Hero heading: "Claudio is a **designer,** lecturer, and director, based in [Golden Gate svg] **San Francisco,** California." Two hero photos (2 cols, 702×723; phone shows only the portrait). "Info" label left (32px) + 4 bio paragraphs right (28/36.4). Divider. "Work Experience" sticky label (top 64) + entries: 68px icon, year pill (#f0f0f0 radius 20, 12px bold), company/role, grey body, optional "Selected projects" (30% alpha) with 3-col cards (227px). Entries separated by 1px rgba(0,0,0,.1) lines, padding-bottom 32. "The early beginnings." block then client logo wall (7 cols of 97×41 SVGs, row gap 24, opacity .7). Footer Next → Work, light theme.
+Hero heading: "Tomas is a **designer,** lecturer, and director, based in [Golden Gate svg] **San Francisco,** California." Two hero photos (2 cols, 702×723; phone shows only the portrait). "Info" label left (32px) + 4 bio paragraphs right (28/36.4). Divider. "Work Experience" sticky label (top 64) + entries: 68px icon, year pill (#f0f0f0 radius 20, 12px bold), company/role, grey body, optional "Selected projects" (30% alpha) with 3-col cards (227px). Entries separated by 1px rgba(0,0,0,.1) lines, padding-bottom 32. "The early beginnings." block then client logo wall (7 cols of 97×41 SVGs, row gap 24, opacity .7). Footer Next → Work, light theme.
 
-## Motion (measured on the source, implemented in `motion.tsx`, `appear.tsx`, `guglieri.css`)
+## Motion (measured on the source, implemented in `motion.tsx`, `appear.tsx`, `hrnsky.css`)
 | Interaction | Source behaviour | Clone |
 |---|---|---|
 | Page transition | `document.startViewTransition`; `::view-transition-new(root)` wipes in left→right via gradient mask driven by `--view-transition-wipe-offset` 0→1, 0.4s `cubic-bezier(.27,0,.51,1)`; old root held 0.2s | `TransitionLink` (`onNavigate`) starts the view transition, resolved by `RouteTransitionListener` after commit; same CSS |
@@ -69,7 +69,7 @@ Hero heading: "Claudio is a **designer,** lecturer, and director, based in [Gold
 - /work tablet: "Personal projects" heading overlaps the last case card's caption row (−63px).
 - About: Huge/Fantasy card rows are ~6px tighter (`compact`); tablet card tiles aren't square per entry (`raw/about_tablet_cards.txt`).
 
-## Verification (local vs source, `scripts/compare-guglieri.js`)
+## Verification (local vs source, `scripts/compare-hrnsky.js`)
 - Page heights within 0.1% at 1440 and 1000 for /work and all case studies; text anchors within ±10px.
 - 390px: /work ±5px, Composer ±3px; Tadpole +30px, Opal C1 −68px at the contact block.
 - Remaining gap: /about at 1000px drifts to −112px by the contact block (entry/card spacing at tablet not fully characterised); /about at 390px +25px.

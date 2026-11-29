@@ -1,9 +1,9 @@
-/* guglieri.com clone — fonts, tokens and type scale.
+/* hrnsky.com clone — fonts, tokens and type scale.
    Breakpoints mirror the Framer source: phone <810, tablet 810–1199, desktop ≥1200. */
 
 @font-face {
   font-family: "Raveo Variable";
-  src: url("/sites/guglieri/fonts/raveo-variable.woff2") format("woff2");
+  src: url("/sites/hrnsky/fonts/raveo-variable.woff2") format("woff2");
   font-style: normal;
   font-weight: 100 1000;
   font-display: swap;
@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: "Inter Display";
-  src: url("/sites/guglieri/fonts/inter-display-latin.woff2") format("woff2");
+  src: url("/sites/hrnsky/fonts/inter-display-latin.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;

@@ -3,3 +3,39 @@
 [17790343ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
 [17793433ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
 [17793452ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18609908ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18610911ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18611916ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18612919ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18613925ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18618932ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18623937ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18628950ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18633986ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=yFOoqU9TRaQYKZ_tEx2_9' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[18639018ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18642758ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18642794ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18644046ms] [WARNING] Image with src "/sites/hrnsky/images/V0H0vkRo8mCS0Iix5rcLeDFE.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18645111ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18645620ms] [LOG] [Fast Refresh] done in 611ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18666690ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18666707ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18668259ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18668274ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18669945ms] [WARNING] Image with src "/sites/hrnsky/images/V2WBeW5oEUCd9VZjVLK0p4TiKbg.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18670494ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18670508ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18671780ms] [WARNING] Image with src "/sites/hrnsky/images/x2SS7OEUUntt2NexFLDh59cLrDA.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18673309ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18673320ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18674700ms] [WARNING] Image with src "/sites/hrnsky/images/l8Ts2fwgkkt0eSQqnrytQftxDg.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18675366ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18675379ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18676799ms] [WARNING] Image with src "/sites/hrnsky/images/dTVpskKz9OZUL9r1gnrVyY4Rmww.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[18676984ms] [WARNING] Image with src "/sites/hrnsky/images/PBDpmsPbUaOOKE16vHu6Oi4pb6I.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761

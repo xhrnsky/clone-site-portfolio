@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { CASE_SLUGS, SITE_URL } from "@/components/sites/guglieri/data";
+import { CASE_SLUGS, SITE_URL } from "@/components/sites/hrnsky/data";
 
 export const dynamic = "force-static";
 

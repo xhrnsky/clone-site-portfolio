@@ -8,7 +8,7 @@
       "h": 26,
       "op": 1,
       "t": "T",
-      "txt": "Claudio Guglieri",
+      "txt": "Tomas Harensky",
       "fs": "22px",
       "c": "rgb(17, 17, 17)",
       "href": ""
@@ -1266,10 +1266,10 @@
       "h": 38,
       "op": 1,
       "t": "T",
-      "txt": "claudio@guglieri.com",
+      "txt": "tomas@hrnsky.com",
       "fs": "32px",
       "c": "rgba(17, 17, 17, 0.3)",
-      "href": "mailto:claudio@guglieri.com"
+      "href": "mailto:tomas@hrnsky.com"
     },
     {
       "x": 725,
@@ -1281,7 +1281,7 @@
       "txt": "Twitter",
       "fs": "32px",
       "c": "rgb(17, 17, 17)",
-      "href": "https://twitter.com/claudioguglieri"
+      "href": "https://twitter.com/tomasharensky"
     },
     {
       "x": 725,
@@ -1293,7 +1293,7 @@
       "txt": "Instagram",
       "fs": "32px",
       "c": "rgb(17, 17, 17)",
-      "href": "https://instagram.com/guglieri.live"
+      "href": "https://instagram.com/hrnsky.live"
     },
     {
       "x": 725,
@@ -1305,7 +1305,7 @@
       "txt": "LinkedIn",
       "fs": "32px",
       "c": "rgb(17, 17, 17)",
-      "href": "https://www.linkedin.com/in/claudioguglieri/"
+      "href": "https://www.linkedin.com/in/tomasharensky/"
     },
     {
       "x": 24,

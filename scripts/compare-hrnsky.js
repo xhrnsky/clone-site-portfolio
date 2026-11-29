@@ -29,7 +29,7 @@ async (page) => {
     for (const [p, list] of Object.entries(anchors)) {
       await page.setViewportSize({ width: w, height: 900 });
       const r = {};
-      for (const [k, base] of [["src", "https://guglieri.com/"], ["loc", "http://localhost:3100/"]]) {
+      for (const [k, base] of [["src", "https://hrnsky.com/"], ["loc", "http://localhost:3100/"]]) {
         await page.goto(base + p, { waitUntil: "networkidle" });
         for (let i = 0; i < 30; i++) { await page.mouse.wheel(0, 800); await page.waitForTimeout(40); }
         await page.waitForTimeout(400);

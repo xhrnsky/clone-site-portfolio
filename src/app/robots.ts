@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/components/sites/guglieri/data";
+import { SITE_URL } from "@/components/sites/hrnsky/data";
 
 export const dynamic = "force-static";
 

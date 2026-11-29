@@ -1,17 +1,17 @@
 {
   "heroImgs": [
-    "/sites/guglieri/images/V14WNargg6C7cCPCwX1EJiuBw.jpg",
-    "/sites/guglieri/images/7DYuthQrX2OaNAQPuq17teFoEuw.jpg"
+    "/sites/hrnsky/images/V14WNargg6C7cCPCwX1EJiuBw.jpg",
+    "/sites/hrnsky/images/7DYuthQrX2OaNAQPuq17teFoEuw.jpg"
   ],
   "bio": [
-    "Claudio is a designer and lecturer based in San Francisco, California. His work spans software, hardware, web, motion, 3D, physical installations, and emerging interfaces—always with a focus on building coherent brand experiences.",
+    "Tomas is a designer and lecturer based in San Francisco, California. His work spans software, hardware, web, motion, 3D, physical installations, and emerging interfaces—always with a focus on building coherent brand experiences.",
     "For the past two decades, he has worked with companies such as Microsoft, Google, Apple, and Meta, as well as smaller but mighty startups like Physical Intelligence, Playground, and, most recently, Opal Camera, where he joined as Head of Design. There, he helped establish the brand’s credibility, launch a new consumer device to market, and incubate the future of their product lineup.",
-    "Throughout his career, Claudio has worked across nearly every vertical—gaming, healthcare, entertainment, and finance—gaining a broad perspective on the principles, essentials, and pitfalls of interactive design.",
-    "Beyond his professional work, Claudio is known for his deep love for design, his leadership, and his contributions to the community through lectures and writing."
+    "Throughout his career, Tomas has worked across nearly every vertical—gaming, healthcare, entertainment, and finance—gaining a broad perspective on the principles, essentials, and pitfalls of interactive design.",
+    "Beyond his professional work, Tomas is known for his deep love for design, his leadership, and his contributions to the community through lectures and writing."
   ],
   "entries": [
     {
-      "icon": "/sites/guglieri/svg/company-0.svg",
+      "icon": "/sites/hrnsky/svg/company-0.svg",
       "compact": false,
       "tabletCardRatio": 1,
       "years": "2025",
@@ -24,7 +24,7 @@
       "cards": []
     },
     {
-      "icon": "/sites/guglieri/svg/company-1.svg",
+      "icon": "/sites/hrnsky/svg/company-1.svg",
       "compact": false,
       "tabletCardRatio": 1.0063,
       "years": "2022 - 2025",
@@ -39,25 +39,25 @@
         {
           "title": "Opal Tadpole",
           "subtitle": "Brand, campaign, website",
-          "image": "/sites/guglieri/images/YGUUDVNGPTRI8iboptBWpaMBio.jpg",
+          "image": "/sites/hrnsky/images/YGUUDVNGPTRI8iboptBWpaMBio.jpg",
           "href": "/work/tadpole"
         },
         {
           "title": "Opal Composer",
           "subtitle": "App",
-          "image": "/sites/guglieri/images/j4KrghjV5tc4PE47N4VLqNxBNxg.jpg",
+          "image": "/sites/hrnsky/images/j4KrghjV5tc4PE47N4VLqNxBNxg.jpg",
           "href": "/work/composer"
         },
         {
           "title": "Opal Camera",
           "subtitle": "Brand, website",
-          "image": "/sites/guglieri/images/QKfpgYmeCaRw951sEJW0Dxq08Hk.jpg",
+          "image": "/sites/hrnsky/images/QKfpgYmeCaRw951sEJW0Dxq08Hk.jpg",
           "href": "/work/opalcamera"
         }
       ]
     },
     {
-      "icon": "/sites/guglieri/svg/company-2.svg",
+      "icon": "/sites/hrnsky/svg/company-2.svg",
       "compact": false,
       "tabletCardRatio": 0.9695,
       "years": "2016 - 2025",
@@ -71,61 +71,61 @@
         {
           "title": "Physical Intelligence",
           "subtitle": "Infographics",
-          "image": "/sites/guglieri/images/5U61QF8V4nezOgpenxJHn1qeNF0.jpg",
+          "image": "/sites/hrnsky/images/5U61QF8V4nezOgpenxJHn1qeNF0.jpg",
           "href": ""
         },
         {
           "title": "Voice Viz",
           "subtitle": "Experimental",
-          "image": "/sites/guglieri/images/wstiLVW0TEKNwUOjA8ETMwm7c.jpg",
+          "image": "/sites/hrnsky/images/wstiLVW0TEKNwUOjA8ETMwm7c.jpg",
           "href": ""
         },
         {
           "title": "Oculus",
           "subtitle": "Vision Film",
-          "image": "/sites/guglieri/images/6MHutWdSTFkj2IceG9egboZBWA.jpg",
+          "image": "/sites/hrnsky/images/6MHutWdSTFkj2IceG9egboZBWA.jpg",
           "href": ""
         },
         {
           "title": "Playground AI",
           "subtitle": "Creator platform",
-          "image": "/sites/guglieri/images/FpRMtKrRUUeNqSwzEEhZsfLas.jpg",
+          "image": "/sites/hrnsky/images/FpRMtKrRUUeNqSwzEEhZsfLas.jpg",
           "href": ""
         },
         {
           "title": "Lonely Planet",
           "subtitle": "App",
-          "image": "/sites/guglieri/images/9nV9HWplePigHUSg9CnnlT64.jpg",
+          "image": "/sites/hrnsky/images/9nV9HWplePigHUSg9CnnlT64.jpg",
           "href": ""
         },
         {
           "title": "Playground AI",
           "subtitle": "Product, Website",
-          "image": "/sites/guglieri/images/CVSSSjiIbVngOQa5xPLCyZohnfI.jpg",
+          "image": "/sites/hrnsky/images/CVSSSjiIbVngOQa5xPLCyZohnfI.jpg",
           "href": ""
         },
         {
           "title": "Mixpanel",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/J8beJtBbwL97wOEqWQDfsSA7UU.jpg",
+          "image": "/sites/hrnsky/images/J8beJtBbwL97wOEqWQDfsSA7UU.jpg",
           "href": ""
         },
         {
           "title": "Decentraland",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/t5I7e7wvldebWBYnMbrJlIO08pg.jpg",
+          "image": "/sites/hrnsky/images/t5I7e7wvldebWBYnMbrJlIO08pg.jpg",
           "href": ""
         },
         {
           "title": "Lonely Planet",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/4bo0g0Us9anNO6c4igZLEl8.jpg",
+          "image": "/sites/hrnsky/images/4bo0g0Us9anNO6c4igZLEl8.jpg",
           "href": ""
         }
       ]
     },
     {
-      "icon": "/sites/guglieri/svg/company-3.svg",
+      "icon": "/sites/hrnsky/svg/company-3.svg",
       "compact": true,
       "tabletCardRatio": 1.0063,
       "years": "2019 - 2022",
@@ -141,43 +141,43 @@
         {
           "title": "Google 237",
           "subtitle": "Experiential Design",
-          "image": "/sites/guglieri/images/v54jXZ6xVAiHgewVaWxtC9hZo.jpg",
+          "image": "/sites/hrnsky/images/v54jXZ6xVAiHgewVaWxtC9hZo.jpg",
           "href": ""
         },
         {
           "title": "Riot Games",
           "subtitle": "Video Platform",
-          "image": "/sites/guglieri/images/ddvLxzTsmji1W2au1iEUu0UVkpo.jpg",
+          "image": "/sites/hrnsky/images/ddvLxzTsmji1W2au1iEUu0UVkpo.jpg",
           "href": ""
         },
         {
           "title": "Yohana",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/DKgmhxpsIh8UVSdOTi4IzHRo.jpg",
+          "image": "/sites/hrnsky/images/DKgmhxpsIh8UVSdOTi4IzHRo.jpg",
           "href": ""
         },
         {
           "title": "Motortrend",
           "subtitle": "App",
-          "image": "/sites/guglieri/images/n7ZmRSgMtcEOq3MjktOFDa2gmo.jpg",
+          "image": "/sites/hrnsky/images/n7ZmRSgMtcEOq3MjktOFDa2gmo.jpg",
           "href": ""
         },
         {
           "title": "LG",
           "subtitle": "App",
-          "image": "/sites/guglieri/images/rAgCouB3FgOdUdCLHmk8CQ6RlVQ.jpg",
+          "image": "/sites/hrnsky/images/rAgCouB3FgOdUdCLHmk8CQ6RlVQ.jpg",
           "href": ""
         },
         {
           "title": "Google Food",
           "subtitle": "Product Vision",
-          "image": "/sites/guglieri/images/IWnNSD9dBKMeojtt4sCdlPbIVs.jpg",
+          "image": "/sites/hrnsky/images/IWnNSD9dBKMeojtt4sCdlPbIVs.jpg",
           "href": ""
         }
       ]
     },
     {
-      "icon": "/sites/guglieri/svg/company-4.svg",
+      "icon": "/sites/hrnsky/svg/company-4.svg",
       "compact": false,
       "tabletCardRatio": 1,
       "years": "2016 - 2018",
@@ -192,25 +192,25 @@
         {
           "title": "Fluent Design",
           "subtitle": "Design system",
-          "image": "/sites/guglieri/images/vCfJtAxeOgjewK0LIr1rXhqdJ0Y.jpg",
+          "image": "/sites/hrnsky/images/vCfJtAxeOgjewK0LIr1rXhqdJ0Y.jpg",
           "href": ""
         },
         {
           "title": "Microsoft Groove",
           "subtitle": "App",
-          "image": "/sites/guglieri/images/uHz80rMts1pUYEY4wIydhoNxrg.jpg",
+          "image": "/sites/hrnsky/images/uHz80rMts1pUYEY4wIydhoNxrg.jpg",
           "href": ""
         },
         {
           "title": "Windows Wallpaper",
           "subtitle": "Art Direction, Post Production",
-          "image": "/sites/guglieri/images/B6ZSiEOE1EUWl7xtsYx7rXRBo2w.jpg",
+          "image": "/sites/hrnsky/images/B6ZSiEOE1EUWl7xtsYx7rXRBo2w.jpg",
           "href": ""
         }
       ]
     },
     {
-      "icon": "/sites/guglieri/svg/company-5.svg",
+      "icon": "/sites/hrnsky/svg/company-5.svg",
       "compact": false,
       "tabletCardRatio": 1,
       "years": "2015 - 2016",
@@ -225,13 +225,13 @@
         {
           "title": "Apple Newsroom",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/U1iRBU8ydwt6Ngk6CGaxfHjOqY.jpg",
+          "image": "/sites/hrnsky/images/U1iRBU8ydwt6Ngk6CGaxfHjOqY.jpg",
           "href": ""
         }
       ]
     },
     {
-      "icon": "/sites/guglieri/svg/company-6.svg",
+      "icon": "/sites/hrnsky/svg/company-6.svg",
       "compact": true,
       "tabletCardRatio": 0.9695,
       "years": "2010 - 2015",
@@ -246,43 +246,43 @@
         {
           "title": "Nick App",
           "subtitle": "iPad App",
-          "image": "/sites/guglieri/images/Ja8gtP8NoILxgnXF4dg2gsn90.jpg",
+          "image": "/sites/hrnsky/images/Ja8gtP8NoILxgnXF4dg2gsn90.jpg",
           "href": ""
         },
         {
           "title": "Huawei EMUI",
           "subtitle": "Mobile OS",
-          "image": "/sites/guglieri/images/cIKyslvEAK5gZFYOUJO1lBack.jpg",
+          "image": "/sites/hrnsky/images/cIKyslvEAK5gZFYOUJO1lBack.jpg",
           "href": ""
         },
         {
           "title": "Adobe Photoshop",
           "subtitle": "Onboarding Education",
-          "image": "/sites/guglieri/images/AI4BIqKfXq3NXd9FC7TiO0ZBqT0.jpg",
+          "image": "/sites/hrnsky/images/AI4BIqKfXq3NXd9FC7TiO0ZBqT0.jpg",
           "href": ""
         },
         {
           "title": "Google Ramayana",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/PTBGozcRCUASLezcIZBxy0NTzE.jpg",
+          "image": "/sites/hrnsky/images/PTBGozcRCUASLezcIZBxy0NTzE.jpg",
           "href": ""
         },
         {
           "title": "USA Today",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/xvhPq4jvnJvWGcth3Y4nfsccM.jpg",
+          "image": "/sites/hrnsky/images/xvhPq4jvnJvWGcth3Y4nfsccM.jpg",
           "href": ""
         },
         {
           "title": "CNN",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/VS88Uifu87C8gkCblFaLeTqxrg.jpg",
+          "image": "/sites/hrnsky/images/VS88Uifu87C8gkCblFaLeTqxrg.jpg",
           "href": ""
         }
       ]
     },
     {
-      "icon": "/sites/guglieri/svg/company-7.svg",
+      "icon": "/sites/hrnsky/svg/company-7.svg",
       "compact": false,
       "tabletCardRatio": 0.9509,
       "years": "2011 - 2012",
@@ -297,13 +297,13 @@
         {
           "title": "Escape Flight",
           "subtitle": "Website",
-          "image": "/sites/guglieri/images/wi64m6dnXYw610LyE7ASj7Plk.jpg",
+          "image": "/sites/hrnsky/images/wi64m6dnXYw610LyE7ASj7Plk.jpg",
           "href": ""
         },
         {
           "title": "Google Shop",
           "subtitle": "Vision Film",
-          "image": "/sites/guglieri/images/ZvEQlO0szlafucUzCbbSjEWJ7g.jpg",
+          "image": "/sites/hrnsky/images/ZvEQlO0szlafucUzCbbSjEWJ7g.jpg",
           "href": ""
         }
       ]
@@ -317,34 +317,34 @@
     ]
   },
   "logos": [
-    "/sites/guglieri/svg/logo-00.svg",
-    "/sites/guglieri/svg/logo-01.svg",
-    "/sites/guglieri/svg/logo-02.svg",
-    "/sites/guglieri/svg/logo-03.svg",
-    "/sites/guglieri/svg/logo-04.svg",
-    "/sites/guglieri/svg/logo-05.svg",
-    "/sites/guglieri/svg/logo-06.svg",
-    "/sites/guglieri/svg/logo-07.svg",
-    "/sites/guglieri/svg/logo-08.svg",
-    "/sites/guglieri/svg/logo-09.svg",
-    "/sites/guglieri/svg/logo-10.svg",
-    "/sites/guglieri/svg/logo-11.svg",
-    "/sites/guglieri/svg/logo-12.svg",
-    "/sites/guglieri/svg/logo-13.svg",
-    "/sites/guglieri/svg/logo-14.svg",
-    "/sites/guglieri/svg/logo-15.svg",
-    "/sites/guglieri/svg/logo-16.svg",
-    "/sites/guglieri/svg/logo-17.svg",
-    "/sites/guglieri/svg/logo-18.svg",
-    "/sites/guglieri/svg/logo-19.svg",
-    "/sites/guglieri/svg/logo-20.svg",
-    "/sites/guglieri/svg/logo-21.svg",
-    "/sites/guglieri/svg/logo-22.svg",
-    "/sites/guglieri/svg/logo-23.svg",
-    "/sites/guglieri/svg/logo-24.svg",
-    "/sites/guglieri/svg/logo-25.svg",
-    "/sites/guglieri/svg/logo-26.svg",
-    "/sites/guglieri/svg/logo-27.svg"
+    "/sites/hrnsky/svg/logo-00.svg",
+    "/sites/hrnsky/svg/logo-01.svg",
+    "/sites/hrnsky/svg/logo-02.svg",
+    "/sites/hrnsky/svg/logo-03.svg",
+    "/sites/hrnsky/svg/logo-04.svg",
+    "/sites/hrnsky/svg/logo-05.svg",
+    "/sites/hrnsky/svg/logo-06.svg",
+    "/sites/hrnsky/svg/logo-07.svg",
+    "/sites/hrnsky/svg/logo-08.svg",
+    "/sites/hrnsky/svg/logo-09.svg",
+    "/sites/hrnsky/svg/logo-10.svg",
+    "/sites/hrnsky/svg/logo-11.svg",
+    "/sites/hrnsky/svg/logo-12.svg",
+    "/sites/hrnsky/svg/logo-13.svg",
+    "/sites/hrnsky/svg/logo-14.svg",
+    "/sites/hrnsky/svg/logo-15.svg",
+    "/sites/hrnsky/svg/logo-16.svg",
+    "/sites/hrnsky/svg/logo-17.svg",
+    "/sites/hrnsky/svg/logo-18.svg",
+    "/sites/hrnsky/svg/logo-19.svg",
+    "/sites/hrnsky/svg/logo-20.svg",
+    "/sites/hrnsky/svg/logo-21.svg",
+    "/sites/hrnsky/svg/logo-22.svg",
+    "/sites/hrnsky/svg/logo-23.svg",
+    "/sites/hrnsky/svg/logo-24.svg",
+    "/sites/hrnsky/svg/logo-25.svg",
+    "/sites/hrnsky/svg/logo-26.svg",
+    "/sites/hrnsky/svg/logo-27.svg"
   ],
-  "nextImage": "/sites/guglieri/images/V2WBeW5oEUCd9VZjVLK0p4TiKbg.jpg"
+  "nextImage": "/sites/hrnsky/images/V2WBeW5oEUCd9VZjVLK0p4TiKbg.jpg"
 }

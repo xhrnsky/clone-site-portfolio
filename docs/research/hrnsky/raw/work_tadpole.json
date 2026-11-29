@@ -93,7 +93,7 @@
       h: 26,
       op: 1,
       t: 'T',
-      txt: 'Claudio Guglieri',
+      txt: 'Tomas Harensky',
       fs: '22px',
       ff: '"Raveo Variable Variable"',
       fv: '"opsz" 30, "wght" 450',
@@ -305,7 +305,7 @@
       ls: '-2.56px',
       c: 'rgb(0, 0, 0)',
       href: '',
-      name: 'Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences.'
+      name: 'Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences.'
     },
     {
       x: 1374,
@@ -399,7 +399,7 @@
       h: 17,
       op: 1,
       t: 'T',
-      txt: 'Design & Creative Direction. Claudio Guglieri',
+      txt: 'Design & Creative Direction. Tomas Harensky',
       fs: '14px',
       ff: '"Raveo Variable Variable"',
       fv: '"opsz" 32, "wght" 450',
@@ -416,7 +416,7 @@
       h: 17,
       op: 1,
       t: 'T',
-      txt: 'Photography and 3D. Hugo Ahlberg, Claudio Guglieri',
+      txt: 'Photography and 3D. Hugo Ahlberg, Tomas Harensky',
       fs: '14px',
       ff: '"Raveo Variable Variable"',
       fv: '"opsz" 32, "wght" 450',
@@ -1368,14 +1368,14 @@
       h: 38,
       op: 1,
       t: 'T',
-      txt: 'claudio@guglieri.com',
+      txt: 'tomas@hrnsky.com',
       fs: '32px',
       ff: '"Raveo Variable Variable"',
       fv: '"opsz" 32, "wght" 400',
       lh: '38.4px',
       ls: '-0.64px',
       c: 'rgba(17, 17, 17, 0.3)',
-      href: 'mailto:claudio@guglieri.com',
+      href: 'mailto:tomas@hrnsky.com',
       name: 'Variant 1'
     },
     {
@@ -1392,7 +1392,7 @@
       lh: '38.4px',
       ls: '-0.64px',
       c: 'rgb(17, 17, 17)',
-      href: 'https://twitter.com/claudioguglieri',
+      href: 'https://twitter.com/tomasharensky',
       name: 'Variant 1'
     },
     {
@@ -1409,7 +1409,7 @@
       lh: '38.4px',
       ls: '-0.64px',
       c: 'rgb(17, 17, 17)',
-      href: 'https://instagram.com/guglieri.live',
+      href: 'https://instagram.com/hrnsky.live',
       name: 'Variant 1'
     },
     {
@@ -1426,7 +1426,7 @@
       lh: '38.4px',
       ls: '-0.64px',
       c: 'rgb(17, 17, 17)',
-      href: 'https://www.linkedin.com/in/claudioguglieri/',
+      href: 'https://www.linkedin.com/in/tomasharensky/',
       name: 'Variant 1'
     },
     {
@@ -1444,7 +1444,7 @@
       ls: '-2.56px',
       c: 'rgba(255, 255, 255, 0.2)',
       href: './composer',
-      name: 'Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences.'
+      name: 'Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences.'
     },
     {
       x: 233,
@@ -1461,7 +1461,7 @@
       ls: '-2.56px',
       c: 'rgb(255, 255, 255)',
       href: './composer',
-      name: 'Claudio Guglieri is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences.'
+      name: 'Tomas Harensky is a designer, lecturer and design executive with over two decades of experience working for brands crafting digital products and interactive experiences.'
     },
     {
       x: -14,
