@@ -76,9 +76,9 @@ export const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
 
 /** Main navigation (local routes only). */
 export const NAV: readonly { label: string; href: string }[] = [
-  { label: "Home", href: "/work" },
+  { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Work", href: "/work" },
+  { label: "Work", href: "/" },
 ];
 
 const SOCIAL_HREF = "https://hrnsky.com/#";
@@ -90,3 +90,6 @@ export const SOCIALS = [
 ] as const;
 
 export const EMAIL = "tomas@hrnsky.com";
+
+/** Production origin, used for absolute URLs (sitemap, robots). */
+export const SITE_URL = "https://hrnsky.com";

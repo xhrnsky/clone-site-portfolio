@@ -12,7 +12,7 @@ export default function About() {
   return (
     <>
       <AboutPage />
-      <SiteFooter next={{ label: "Work", href: "/work", image: about.nextImage, theme: "light" }} />
+      <SiteFooter next={{ label: "Work", href: "/", image: about.nextImage, theme: "light" }} />
     </>
   );
 }

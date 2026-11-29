@@ -7,14 +7,14 @@ export const metadata: Metadata = {
   description: "Guglieri.com represents the work of Claudio Guglieri.",
 };
 
-export default function WorkPage() {
+export default function HomePage() {
   return (
     <>
       <WorkIndex />
       <SiteFooter
         next={{
           label: "Talks.",
-          href: "/work",
+          href: "/",
           image: "/sites/guglieri/images/V0H0vkRo8mCS0Iix5rcLeDFE.jpg",
           theme: "dark",
         }}

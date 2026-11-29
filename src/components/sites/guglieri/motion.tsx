@@ -85,13 +85,16 @@ export function MagnetLabel({ className, children }: { className?: string; child
  */
 let pendingRoute: { path: string; resolve: () => void } | null = null;
 
+/** The static export uses trailing slashes (`/about/`) while usePathname() reports `/about`. */
+const samePath = (a: string, b: string) => a.replace(/\/+$/, "") === b.replace(/\/+$/, "");
+
 function wipeTo(href: string, push: (href: string) => void): boolean {
   if (typeof document.startViewTransition !== "function") return false;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
   const url = new URL(href, window.location.href);
   if (url.origin !== window.location.origin) return false;
   const path = url.pathname;
-  if (path === window.location.pathname) return false;
+  if (samePath(path, window.location.pathname)) return false;
   document.startViewTransition(
     () =>
       new Promise<void>((resolve) => {
@@ -108,7 +111,7 @@ function wipeTo(href: string, push: (href: string) => void): boolean {
 export function RouteTransitionListener() {
   const pathname = usePathname();
   useLayoutEffect(() => {
-    if (pendingRoute && pendingRoute.path === pathname) {
+    if (pendingRoute && samePath(pendingRoute.path, pathname)) {
       pendingRoute.resolve();
       pendingRoute = null;
     }

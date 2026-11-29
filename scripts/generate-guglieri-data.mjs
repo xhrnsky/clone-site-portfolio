@@ -9,15 +9,15 @@ const rawDir = path.join(root, "docs/research/guglieri/raw");
 const assets = JSON.parse(fs.readFileSync(path.join(root, "docs/research/guglieri/asset-map.json"), "utf8"));
 
 // Only links between the rebuilt pages are kept; external and unbuilt targets become "".
-const LOCAL_PAGES = { about: "/about", work: "/work", tadpole: "/work/tadpole", composer: "/work/composer", opalcamera: "/work/opalcamera" };
+const LOCAL_PAGES = { about: "/about", work: "/", tadpole: "/work/tadpole", composer: "/work/composer", opalcamera: "/work/opalcamera" };
 function localHref(href) {
   const slug = (href || "").replace(/^(\.{0,2}\/)+/, "").replace(/^work\//, "").replace(/\/$/, "");
   return Object.hasOwn(LOCAL_PAGES, slug) ? LOCAL_PAGES[slug] : "";
 }
 
-/** Local page if cloned; footers pointing outside the clone (e.g. "../talks") go to /work. */
+/** Local page if cloned; footers pointing outside the clone (e.g. "../talks") go to the homepage (Work index). */
 function nextHref(href) {
-  return localHref(href) || (href ? "/work" : "");
+  return localHref(href) || (href ? "/" : "");
 }
 
 function readRaw(name) {

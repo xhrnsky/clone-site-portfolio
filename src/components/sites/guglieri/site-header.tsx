@@ -8,7 +8,8 @@ import { MagnetLabel, TransitionLink } from "./motion";
 
 export function SiteHeader() {
   const pathname = usePathname();
-  const isActive = (href: string) => pathname === href || (href === "/work" && pathname.startsWith("/work/"));
+  // The homepage is the Work index, so "Work" is active there and on case studies.
+  const isActive = (href: string) => pathname === href || (href === "/" && pathname.startsWith("/work/"));
 
   return (
     <>
@@ -40,7 +41,7 @@ export function SiteHeader() {
         className="sticky top-0 z-[2] hidden h-[60px] items-center bg-white pt-[14px] pr-4 pb-[14px] pl-2 min-[810px]:flex"
       >
         {NAV.map((item) => {
-          // Home also points to /work; only "Work" shows the active state.
+          // Home also points to the Work index; only "Work" shows the active state.
           const active = item.label !== "Home" && isActive(item.href);
           const label = (
             <MagnetLabel className={active ? "text-[var(--gg-ink)]" : "text-[var(--gg-faint)]"}>{item.label}</MagnetLabel>

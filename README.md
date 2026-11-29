@@ -141,6 +141,14 @@ npm run typecheck # TypeScript check
 npm run check  # Run lint + typecheck + build
 ```
 
+### Static hosting (Apache)
+
+`npm run build` also writes a static copy of the site to `static-site/` (plain HTML, CSS and JS
+with `.htaccess`, `404.html`, `robots.txt` and `sitemap.xml`). Upload the **contents** of that
+folder to the domain's document root (e.g. `public_html`). `npm run build:static` rebuilds only
+the static copy. It runs first, because the export reuses `.next/` and the standalone build must
+come last.
+
 ### If using docker
 
 ```bash
