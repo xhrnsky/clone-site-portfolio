@@ -23,11 +23,11 @@ export function WorkCard({ card, sizes, className, captionClassName = "pb-[26px]
   const body = (
     <>
       <MagnetTile
-        className={cn("gg-tile relative aspect-square overflow-hidden rounded-2xl bg-[var(--gg-tile)]", tileClassName)}
+        className={cn("hr-tile relative aspect-square overflow-hidden rounded-2xl bg-[var(--hr-tile)]", tileClassName)}
         style={tileStyle}
         overlay={
           badge ? (
-            <span className="gg-badge gg-t-badge absolute top-[10px] right-[10px] rounded-[30px] bg-black/5 px-3 py-2 text-[#666]">
+            <span className="hr-badge hr-t-badge absolute top-[10px] right-[10px] rounded-[30px] bg-black/5 px-3 py-2 text-[#666]">
               {badge}
             </span>
           ) : null
@@ -36,15 +36,15 @@ export function WorkCard({ card, sizes, className, captionClassName = "pb-[26px]
         <Image src={card.image} alt={card.title} fill sizes={sizes} className="object-cover" />
       </MagnetTile>
       <div className={cn("flex flex-col gap-[2px] pt-3 pl-2", captionClassName)}>
-        <p className="gg-t-label text-[var(--gg-ink)]">{card.title}</p>
-        {card.subtitle ? <p className="gg-t-sublabel text-[var(--gg-muted)]">{card.subtitle}</p> : null}
+        <p className="hr-t-label text-[var(--hr-ink)]">{card.title}</p>
+        {card.subtitle ? <p className="hr-t-sublabel text-[var(--hr-muted)]">{card.subtitle}</p> : null}
       </div>
     </>
   );
 
-  if (!card.href) return <div className={cn("gg-tile-link block", className)}>{body}</div>;
+  if (!card.href) return <div className={cn("hr-tile-link block", className)}>{body}</div>;
   return (
-    <TransitionLink href={card.href} className={cn("gg-tile-link block", className)}>
+    <TransitionLink href={card.href} className={cn("hr-tile-link block", className)}>
       {body}
     </TransitionLink>
   );

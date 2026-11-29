@@ -23,22 +23,22 @@ function Entry({ entry }: { entry: ExperienceEntry }) {
     <article className="border-b border-[rgba(0,0,0,0.1)] pt-7 pb-8 first:pt-0 min-[1200px]:pt-9">
       <div className="flex items-center justify-between">
         <Image src={entry.icon} alt="" width={68} height={68} unoptimized className="size-[68px]" />
-        <span className="gg-t-pill rounded-[20px] bg-[var(--gg-tile)] px-4 py-[9px] text-[var(--gg-ink)]">
+        <span className="hr-t-pill rounded-[20px] bg-[var(--hr-tile)] px-4 py-[9px] text-[var(--hr-ink)]">
           {entry.years}
         </span>
       </div>
-      <h3 className="gg-t-company mt-4 text-[var(--gg-ink)] min-[1200px]:mt-6">{entry.company}</h3>
-      <p className="gg-t-role text-[var(--gg-ink)]">{entry.role}</p>
+      <h3 className="hr-t-company mt-4 text-[var(--hr-ink)] min-[1200px]:mt-6">{entry.company}</h3>
+      <p className="hr-t-role text-[var(--hr-ink)]">{entry.role}</p>
       <div className="mt-4 flex flex-col gap-5 min-[1200px]:mt-6">
         {entry.body.map((p) => (
-          <p key={p.slice(0, 32)} className="gg-t-body text-[var(--gg-muted)]">
+          <p key={p.slice(0, 32)} className="hr-t-body text-[var(--hr-muted)]">
             {p}
           </p>
         ))}
       </div>
       {entry.cards.length ? (
         <div className="mt-12 -mb-4">
-          {entry.selected ? <p className="gg-t-role mb-[17px] text-[rgba(17,17,17,0.3)]">Selected projects</p> : null}
+          {entry.selected ? <p className="hr-t-role mb-[17px] text-[rgba(17,17,17,0.3)]">Selected projects</p> : null}
           <div className="grid grid-cols-3 gap-x-1">
             {entry.cards.map((card, i) => (
               <WorkCard
@@ -96,11 +96,11 @@ export function AboutPage() {
 
       <section className="px-4 pt-16 pb-[23px] min-[810px]:flex min-[810px]:pt-[72px] min-[810px]:pb-[73px]">
         <div className="hidden min-[810px]:block min-[810px]:w-1/2">
-          <h2 className="gg-t-section sticky top-[64px] text-black">Info</h2>
+          <h2 className="hr-t-section sticky top-[64px] text-black">Info</h2>
         </div>
         <div className="flex flex-col gap-5 min-[810px]:w-1/2 min-[1200px]:pr-4">
           {about.bio.map((p) => (
-            <p key={p.slice(0, 32)} className="gg-t-intro text-[var(--gg-ink)]">
+            <p key={p.slice(0, 32)} className="hr-t-intro text-[var(--hr-ink)]">
               {p}
             </p>
           ))}
@@ -111,7 +111,7 @@ export function AboutPage() {
 
       <section className="px-4 pt-[64px] min-[810px]:flex min-[810px]:pt-[94px] min-[1200px]:pt-[128px]">
         <div className="mb-[10px] min-[810px]:mb-0 min-[810px]:w-1/2">
-          <h2 className="gg-t-section text-black min-[810px]:sticky min-[810px]:top-[64px]">Work Experience</h2>
+          <h2 className="hr-t-section text-black min-[810px]:sticky min-[810px]:top-[64px]">Work Experience</h2>
         </div>
         <div className="min-[810px]:w-1/2 min-[1200px]:pr-4">
           {about.entries.map((entry) => (
@@ -119,10 +119,10 @@ export function AboutPage() {
           ))}
 
           <div className="pt-[30px]">
-            <p className="gg-t-company text-[var(--gg-ink)]">{about.early.title}</p>
-            <p className="gg-t-company text-[var(--gg-ink)]">{about.early.subtitle}</p>
+            <p className="hr-t-company text-[var(--hr-ink)]">{about.early.title}</p>
+            <p className="hr-t-company text-[var(--hr-ink)]">{about.early.subtitle}</p>
             {about.early.body.map((p) => (
-              <p key={p.slice(0, 32)} className="gg-t-body mt-[35px] text-[var(--gg-muted)]">
+              <p key={p.slice(0, 32)} className="hr-t-body mt-[35px] text-[var(--hr-muted)]">
                 {p}
               </p>
             ))}

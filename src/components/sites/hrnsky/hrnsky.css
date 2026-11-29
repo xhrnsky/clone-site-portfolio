@@ -19,19 +19,19 @@
     U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-.gg {
-  --gg-ink: #111111;
-  --gg-black: #000000;
-  --gg-faint: #cfcfcf;
-  --gg-ghost: #d1d3d6;
-  --gg-muted: #868686;
-  --gg-tile: #f0f0f0;
-  --gg-line: #f0f0f0;
-  --gg-yellow: #ffdb00;
-  --gg-gutter: 16px;
+.hr {
+  --hr-ink: #111111;
+  --hr-black: #000000;
+  --hr-faint: #cfcfcf;
+  --hr-ghost: #d1d3d6;
+  --hr-muted: #868686;
+  --hr-tile: #f0f0f0;
+  --hr-line: #f0f0f0;
+  --hr-yellow: #ffdb00;
+  --hr-gutter: 16px;
 
   background: #fff;
-  color: var(--gg-ink);
+  color: var(--hr-ink);
   font-family: "Raveo Variable", "Raveo Variable Placeholder", ui-sans-serif, system-ui, sans-serif;
   font-weight: 1000;
   font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
@@ -42,25 +42,25 @@
 }
 
 /* ---- type styles (phone first) ---- */
-.gg-t-header {
+.hr-t-header {
   font-size: 20px;
   line-height: 26px;
   letter-spacing: -0.4px;
   font-variation-settings: "opsz" 30, "wght" 450;
 }
-.gg-t-name {
+.hr-t-name {
   font-size: 16px;
   line-height: 22.4px;
   letter-spacing: -0.32px;
   font-variation-settings: "opsz" 22, "wght" 400;
 }
-.gg-t-lede {
+.hr-t-lede {
   font-size: 16px;
   line-height: 22.4px;
   letter-spacing: -0.32px;
   font-variation-settings: "opsz" 22, "wght" 400;
 }
-.gg-t-clock {
+.hr-t-clock {
   font-family: "Inter Display", "Inter Display Placeholder", ui-sans-serif, sans-serif;
   font-variation-settings: normal;
   font-weight: 400;
@@ -68,105 +68,105 @@
   line-height: 26px;
   letter-spacing: -1.76px;
 }
-.gg-t-nav {
+.hr-t-nav {
   font-size: 14px;
   line-height: 22.4px;
   letter-spacing: -0.28px;
   font-variation-settings: "opsz" 14, "wght" 550;
 }
-.gg-t-display {
+.hr-t-display {
   font-size: 40px;
   line-height: 44px;
   letter-spacing: -1.6px;
   font-variation-settings: "opsz" 32, "wght" 800;
 }
-.gg-t-h2 {
+.hr-t-h2 {
   font-size: 22px;
   line-height: 26.4px;
   letter-spacing: -0.44px;
   font-variation-settings: "opsz" 32, "wght" 800;
 }
-.gg-t-intro {
+.hr-t-intro {
   font-size: 20px;
   line-height: 26px;
   letter-spacing: -0.4px;
   font-variation-settings: "opsz" 32, "wght" 400;
 }
-.gg-t-credits {
+.hr-t-credits {
   font-size: 12px;
   line-height: 19.2px;
   letter-spacing: -0.24px;
   font-variation-settings: "opsz" 32, "wght" 450;
 }
-.gg-t-label {
+.hr-t-label {
   font-size: 10px;
   line-height: 12px;
   font-variation-settings: "opsz" 14, "wght" 700;
 }
-.gg-t-sublabel {
+.hr-t-sublabel {
   font-size: 10px;
   line-height: 12px;
   font-variation-settings: "opsz" 26, "wght" 500;
 }
-.gg-t-contact {
+.hr-t-contact {
   font-size: 24px;
   line-height: 28.8px;
   letter-spacing: -0.48px;
   font-variation-settings: "opsz" 32, "wght" 400;
 }
-.gg-t-social {
+.hr-t-social {
   font-size: 24px;
   line-height: 28.8px;
   letter-spacing: -0.48px;
   font-variation-settings: "opsz" 25, "wght" 800;
 }
-.gg-t-next {
+.hr-t-next {
   font-size: 40px;
   line-height: 48px;
   letter-spacing: -1.6px;
   font-variation-settings: "opsz" 32, "wght" 400;
 }
-.gg-t-next-strong {
+.hr-t-next-strong {
   font-size: 40px;
   line-height: 44px;
   letter-spacing: -1.6px;
   font-variation-settings: "opsz" 32, "wght" 800;
 }
-.gg-t-section {
+.hr-t-section {
   font-size: 24px;
   line-height: 28.8px;
   letter-spacing: -0.48px;
   font-variation-settings: "opsz" 32, "wght" 400;
 }
-.gg-t-company {
+.hr-t-company {
   font-size: 16px;
   line-height: 22.4px;
   letter-spacing: -0.32px;
   font-variation-settings: "opsz" 14, "wght" 600;
 }
-.gg-t-role {
+.hr-t-role {
   font-size: 10px;
   line-height: 12px;
   font-variation-settings: "opsz" 26, "wght" 500;
 }
-.gg-t-body {
+.hr-t-body {
   font-size: 16px;
   line-height: 22.4px;
   letter-spacing: -0.32px;
   font-variation-settings: "opsz" 22, "wght" 400;
 }
-.gg-t-pill {
+.hr-t-pill {
   font-size: 12px;
   line-height: 14.4px;
   font-variation-settings: "opsz" 14, "wght" 700;
 }
-.gg-t-menu {
+.hr-t-menu {
   font-size: 48px;
   line-height: 68px;
   letter-spacing: -1.92px;
   font-variation-settings: "opsz" 32, "wght" 800;
 }
-.gg-t-menu-social {
+.hr-t-menu-social {
   font-size: 22px;
   line-height: 26.4px;
   letter-spacing: -0.44px;
@@ -174,46 +174,46 @@
 }
 
 @media (min-width: 810px) {
-  .gg-t-name {
+  .hr-t-name {
     font-size: 20px;
     line-height: 26px;
     letter-spacing: -0.4px;
     font-variation-settings: "opsz" 30, "wght" 450;
   }
-  .gg-t-lede {
+  .hr-t-lede {
     font-size: 20px;
     line-height: 26px;
     letter-spacing: -0.4px;
     font-variation-settings: "opsz" 30, "wght" 450;
   }
-  .gg-t-display {
+  .hr-t-display {
     font-size: 48px;
     line-height: 52px;
     letter-spacing: -1.92px;
   }
-  .gg-t-h2 {
+  .hr-t-h2 {
     font-size: 32px;
     line-height: 38.4px;
     letter-spacing: -0.64px;
   }
-  .gg-t-credits {
+  .hr-t-credits {
     font-size: 14px;
     line-height: 22.4px;
     letter-spacing: -0.28px;
   }
-  .gg-t-contact,
-  .gg-t-social {
+  .hr-t-contact,
+  .hr-t-social {
     font-size: 28px;
     line-height: 33.6px;
     letter-spacing: -0.56px;
   }
-  .gg-t-next,
-  .gg-t-next-strong {
+  .hr-t-next,
+  .hr-t-next-strong {
     font-size: 48px;
     line-height: 52px;
     letter-spacing: -1.92px;
   }
-  .gg-t-section {
+  .hr-t-section {
     font-size: 28px;
     line-height: 33.6px;
     letter-spacing: -0.56px;
@@ -221,90 +221,90 @@
 }
 
 @media (min-width: 1200px) {
-  .gg-t-name,
-  .gg-t-header,
-  .gg-t-lede {
+  .hr-t-name,
+  .hr-t-header,
+  .hr-t-lede {
     font-size: 22px;
     line-height: 26px;
     letter-spacing: -0.44px;
     font-variation-settings: "opsz" 30, "wght" 450;
   }
-  .gg-t-display {
+  .hr-t-display {
     font-size: 64px;
     line-height: 68px;
     letter-spacing: -2.56px;
   }
-  .gg-t-h2 {
+  .hr-t-h2 {
     font-size: 40px;
     line-height: 48px;
     letter-spacing: -0.8px;
   }
-  .gg-t-intro {
+  .hr-t-intro {
     font-size: 28px;
     line-height: 36.4px;
     letter-spacing: -0.56px;
   }
-  .gg-t-label {
+  .hr-t-label {
     font-size: 12px;
     line-height: 14.4px;
   }
-  .gg-t-sublabel {
+  .hr-t-sublabel {
     font-size: 12px;
     line-height: 14.4px;
   }
-  .gg-t-contact,
-  .gg-t-social {
+  .hr-t-contact,
+  .hr-t-social {
     font-size: 32px;
     line-height: 38.4px;
     letter-spacing: -0.64px;
   }
-  .gg-t-next {
+  .hr-t-next {
     font-size: 64px;
     line-height: 64px;
     letter-spacing: -2.56px;
   }
-  .gg-t-next-strong {
+  .hr-t-next-strong {
     font-size: 64px;
     line-height: 68px;
     letter-spacing: -2.56px;
   }
-  .gg-t-section {
+  .hr-t-section {
     font-size: 32px;
     line-height: 38.4px;
     letter-spacing: -0.64px;
   }
-  .gg-t-company,
-  .gg-t-body {
+  .hr-t-company,
+  .hr-t-body {
     font-size: 18px;
     line-height: 25.2px;
     letter-spacing: -0.36px;
   }
-  .gg-t-role {
+  .hr-t-role {
     font-size: 12px;
     line-height: 14.4px;
   }
-  .gg-t-credits-md {
+  .hr-t-credits-md {
     font-size: 16px;
     letter-spacing: -0.32px;
   }
 }
 
 /* ---- motion (measured on the source) ---- */
-.gg {
+.hr {
   /* Framer spring: stiffness 400, damping 30, mass 1 (settles in ~0.5s, ~3% overshoot). */
-  --gg-spring: linear(0, 0.0275, 0.0969, 0.1914, 0.2982, 0.4081, 0.5143, 0.6124, 0.7, 0.7757, 0.8394, 0.8915, 0.9329,
+  --hr-spring: linear(0, 0.0275, 0.0969, 0.1914, 0.2982, 0.4081, 0.5143, 0.6124, 0.7, 0.7757, 0.8394, 0.8915, 0.9329,
     0.9649, 0.9886, 1.0056, 1.0169, 1.0239, 1.0274, 1.0284, 1.0276, 1.0256, 1.0229, 1.0199, 1.0168, 1.0138, 1.011,
     1.0085, 1.0064, 1.0046, 1.0031, 1.0019, 1.001, 1.0003, 0.9998, 0.9995, 0.9993, 0.9992, 0.9992, 0.9992, 1);
 }
 
-.gg-t-badge {
+.hr-t-badge {
   font-size: 9px;
   line-height: 10.8px;
   font-variation-settings: "opsz" 14, "wght" 700;
 }
 
 /* Hero statements fade in word by word on load. */
-@keyframes gg-appear {
+@keyframes hr-appear {
   from {
     opacity: 0.001;
   }
@@ -312,58 +312,58 @@
     opacity: 1;
   }
 }
-.gg-appear {
-  animation: gg-appear 500ms var(--gg-spring) var(--gg-appear-delay, 0s) both;
+.hr-appear {
+  animation: hr-appear 500ms var(--hr-spring) var(--hr-appear-delay, 0s) both;
 }
 
 /* Magnetic layers (cards, nav); the transform itself is set from pointer position. */
-.gg-magnet {
+.hr-magnet {
   transition:
-    transform 500ms var(--gg-spring),
-    opacity 500ms var(--gg-spring),
+    transform 500ms var(--hr-spring),
+    opacity 500ms var(--hr-spring),
     background-color 200ms ease;
   will-change: transform;
 }
-.gg-tile-link:hover .gg-tile .gg-magnet {
+.hr-tile-link:hover .hr-tile .hr-magnet {
   opacity: 0.9;
 }
 
 /* About cards that open a case study show a pill on hover (no fade on the source). */
-.gg-badge {
+.hr-badge {
   visibility: hidden;
 }
-.gg-tile-link:hover .gg-badge,
-.gg-tile-link:focus-visible .gg-badge {
+.hr-tile-link:hover .hr-badge,
+.hr-tile-link:focus-visible .hr-badge {
   visibility: visible;
 }
 
 /* Nav: instant colour change plus a faint tint behind the moving pill. */
-a:hover > span > .gg-nav-pill,
-a:focus-visible > span > .gg-nav-pill {
-  color: var(--gg-ink);
+a:hover > span > .hr-nav-pill,
+a:focus-visible > span > .hr-nav-pill {
+  color: var(--hr-ink);
   background-color: rgba(17, 17, 17, 0.03);
 }
 
 /* Next footer: the image rests at 102% and settles to 100% while dimming on hover. */
-.gg-next-img {
+.hr-next-img {
   transform: scale(1.02);
   transition:
     transform 600ms cubic-bezier(0.22, 1, 0.36, 1),
     opacity 300ms ease;
 }
-.gg-next:hover .gg-next-img,
-.gg-next:focus-visible .gg-next-img {
+.hr-next:hover .hr-next-img,
+.hr-next:focus-visible .hr-next-img {
   transform: scale(1);
   opacity: 0.6;
 }
 
 /* Page transition: the new page wipes in left → right over the old one (Framer view transition). */
-@property --gg-wipe {
+@property --hr-wipe {
   syntax: "<number>";
   initial-value: 0;
   inherits: false;
 }
-@keyframes gg-vt-hold {
+@keyframes hr-vt-hold {
   from {
     opacity: 1;
   }
@@ -371,64 +371,64 @@ a:focus-visible > span > .gg-nav-pill {
     opacity: 1;
   }
 }
-@keyframes gg-vt-wipe {
+@keyframes hr-vt-wipe {
   from {
-    --gg-wipe: 0;
+    --hr-wipe: 0;
   }
   to {
-    --gg-wipe: 1;
+    --hr-wipe: 1;
   }
 }
 ::view-transition-old(root) {
-  animation: gg-vt-hold 200ms cubic-bezier(0.27, 0, 0.51, 1) both;
+  animation: hr-vt-hold 200ms cubic-bezier(0.27, 0, 0.51, 1) both;
   mix-blend-mode: normal;
 }
 ::view-transition-new(root) {
-  animation: gg-vt-wipe 400ms cubic-bezier(0.27, 0, 0.51, 1) both;
+  animation: hr-vt-wipe 400ms cubic-bezier(0.27, 0, 0.51, 1) both;
   mix-blend-mode: normal;
   -webkit-mask-image: linear-gradient(
     90deg,
-    #000 calc(-100% + 200% * var(--gg-wipe)),
-    transparent calc(200% * var(--gg-wipe))
+    #000 calc(-100% + 200% * var(--hr-wipe)),
+    transparent calc(200% * var(--hr-wipe))
   );
-  mask-image: linear-gradient(90deg, #000 calc(-100% + 200% * var(--gg-wipe)), transparent calc(200% * var(--gg-wipe)));
+  mask-image: linear-gradient(90deg, #000 calc(-100% + 200% * var(--hr-wipe)), transparent calc(200% * var(--hr-wipe)));
 }
 
 /* ---- mobile menu ---- */
-.gg-menu-overlay {
+.hr-menu-overlay {
   opacity: 0;
   visibility: hidden;
   transition:
     opacity 200ms ease,
     visibility 0s linear 200ms;
 }
-.gg-menu-overlay[data-open="true"] {
+.hr-menu-overlay[data-open="true"] {
   opacity: 1;
   visibility: visible;
   transition:
     opacity 200ms ease,
     visibility 0s;
 }
-.gg-menu-content {
+.hr-menu-content {
   opacity: 0.85;
   transform: translateX(30px) scale(0.99);
   transition:
     transform 420ms cubic-bezier(0.3, 1.3, 0.6, 1),
     opacity 300ms ease;
 }
-.gg-menu-overlay[data-open="true"] .gg-menu-content {
+.hr-menu-overlay[data-open="true"] .hr-menu-content {
   opacity: 1;
   transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .gg-magnet,
-  .gg-next-img,
-  .gg-menu-overlay,
-  .gg-menu-content {
+  .hr-magnet,
+  .hr-next-img,
+  .hr-menu-overlay,
+  .hr-menu-content {
     transition: none;
   }
-  .gg-appear {
+  .hr-appear {
     animation: none;
   }
   ::view-transition-old(root),

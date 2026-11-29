@@ -18,8 +18,8 @@ function Idea() {
         width={187}
         height={132}
         preload
-        style={{ "--gg-appear-delay": "0.1s" } as CSSProperties}
-        className="gg-appear pointer-events-none absolute top-[-0.25em] left-[-0.125em] h-[2.0625em] w-[2.92em] max-w-none object-contain"
+        style={{ "--hr-appear-delay": "0.1s" } as CSSProperties}
+        className="hr-appear pointer-events-none absolute top-[-0.25em] left-[-0.125em] h-[2.0625em] w-[2.92em] max-w-none object-contain"
       />
     </span>
   );
@@ -27,11 +27,11 @@ function Idea() {
 
 function FinalFinal() {
   return (
-    <span className="relative mr-[0.125em] ml-[0.125em] inline-block text-[var(--gg-black)]">
+    <span className="relative mr-[0.125em] ml-[0.125em] inline-block text-[var(--hr-black)]">
       <span
         aria-hidden="true"
-        style={{ "--gg-appear-delay": "0.1s" } as CSSProperties}
-        className="gg-appear absolute -top-[0.03em] -right-[0.14em] -bottom-[0.09em] -left-[0.25em] rounded-[100px] bg-[var(--gg-yellow)]"
+        style={{ "--hr-appear-delay": "0.1s" } as CSSProperties}
+        className="hr-appear absolute -top-[0.03em] -right-[0.14em] -bottom-[0.09em] -left-[0.25em] rounded-[100px] bg-[var(--hr-yellow)]"
       />
       <Appear delay={0.75} className="relative">
         final_final
@@ -40,9 +40,9 @@ function FinalFinal() {
   );
 }
 
-function SectionHeading({ children, as = "h2", className = "gg-t-h2" }: { children: string; as?: "h2"; className?: string }) {
+function SectionHeading({ children, as = "h2", className = "hr-t-h2" }: { children: string; as?: "h2"; className?: string }) {
   const Tag = as;
-  return <Tag className={`${className} text-[var(--gg-black)] min-[810px]:ml-[50%]`}>{children}</Tag>;
+  return <Tag className={`${className} text-[var(--hr-black)] min-[810px]:ml-[50%]`}>{children}</Tag>;
 }
 
 function Grid({ cards, variant }: { cards: Card[]; variant: "large" | "small" }) {
@@ -89,7 +89,7 @@ export function WorkIndex() {
       </HeroStatement>
 
       <div className="px-4 pt-4 pb-[15px] min-[810px]:pb-[59px] min-[1200px]:pb-[58px]">
-        <SectionHeading className="gg-t-display">Case studies</SectionHeading>
+        <SectionHeading className="hr-t-display">Case studies</SectionHeading>
         <Grid cards={work.caseStudies} variant="large" />
 
         <div className="pt-[19px] min-[810px]:-mt-[63px] min-[810px]:pt-0 min-[1200px]:mt-0 min-[1200px]:pt-[63px]">

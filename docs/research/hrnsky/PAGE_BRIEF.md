@@ -58,7 +58,7 @@ Hero heading: "Tomas is a **designer,** lecturer, and director, based in [Golden
 | Nav items | Magnetic (r 57, +2%, pull 0.14), tint rgba(17,17,17,.03), radius 8, colour → #111 instantly | `MagnetLabel` (`NAV_MAGNET`) |
 | Header | Hovering anywhere in the header fades the lede #cfcfcf → #111 (~250ms) | `group-hover/header` |
 | Socials | colour → 30% alpha (~250ms) | `hover:` + transition |
-| Next footer | Image rests at 102%, hover settles to 100% (~500ms) and dims to opacity .6 | `.gg-next-img` |
+| Next footer | Image rests at 102%, hover settles to 100% (~500ms) and dims to opacity .6 | `.hr-next-img` |
 | Scroll | Native scroll, no smooth-scroll lib, no scroll-linked or in-view animations; only sticky nav / labels | unchanged |
 | Not interactive on source | case-study tiles, year pills, logos, phone menu button | — |
 

@@ -57,7 +57,7 @@ export function MagnetTile({
   const { target, handlers } = useMagnet<HTMLDivElement>(CARD_MAGNET);
   return (
     <div className={className} style={style} {...handlers}>
-      <div ref={target} className="gg-magnet absolute inset-0">
+      <div ref={target} className="hr-magnet absolute inset-0">
         {children}
       </div>
       {overlay}
@@ -70,7 +70,7 @@ export function MagnetLabel({ className, children }: { className?: string; child
   const { target, handlers } = useMagnet<HTMLSpanElement>(NAV_MAGNET);
   return (
     <span className="block" {...handlers}>
-      <span ref={target} className={cn("gg-magnet gg-nav-pill block rounded-[8px] p-2", className)}>
+      <span ref={target} className={cn("hr-magnet hr-nav-pill block rounded-[8px] p-2", className)}>
         {children}
       </span>
     </span>

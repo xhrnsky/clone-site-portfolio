@@ -20,7 +20,7 @@ function subscribe(onChange: () => void) {
 export function LocalTime() {
   const time = useSyncExternalStore(subscribe, now, now);
   return (
-    <span className="gg-t-clock" suppressHydrationWarning>
+    <span className="hr-t-clock" suppressHydrationWarning>
       {time}
     </span>
   );

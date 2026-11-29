@@ -44,11 +44,11 @@ function Section({ section, title }: { section: CaseSection; title: string }) {
           )}
         >
           <div className="flex flex-col gap-[2px] min-[810px]:w-1/2">
-            {section.title ? <p className="gg-t-label text-[var(--gg-ink)]">{section.title}</p> : null}
-            {section.subtitle ? <p className="gg-t-sublabel text-[var(--gg-muted)]">{section.subtitle}</p> : null}
+            {section.title ? <p className="hr-t-label text-[var(--hr-ink)]">{section.title}</p> : null}
+            {section.subtitle ? <p className="hr-t-sublabel text-[var(--hr-muted)]">{section.subtitle}</p> : null}
           </div>
           {section.subtitleRight ? (
-            <p className="gg-t-sublabel hidden text-[var(--gg-muted)] min-[810px]:block min-[810px]:w-1/2 min-[810px]:self-end min-[810px]:pl-[5px]">
+            <p className="hr-t-sublabel hidden text-[var(--hr-muted)] min-[810px]:block min-[810px]:w-1/2 min-[810px]:self-end min-[810px]:pl-[5px]">
               {section.subtitleRight}
             </p>
           ) : null}
@@ -83,8 +83,8 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
           data.hero.radius === 0 ? "pb-2" : "pb-8",
         )}
       >
-        <h1 className="gg-t-display text-[var(--gg-black)] min-[810px]:ml-[50%]">{data.title}</h1>
-        <p className="gg-t-header mb-[7px] shrink-0 text-[#cccccc]">{data.year}</p>
+        <h1 className="hr-t-display text-[var(--hr-black)] min-[810px]:ml-[50%]">{data.title}</h1>
+        <p className="hr-t-header mb-[7px] shrink-0 text-[#cccccc]">{data.year}</p>
       </div>
 
       <div className="px-4">
@@ -95,7 +95,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
         <div className="min-[810px]:ml-[50%] min-[810px]:pr-4">
           <div className={cn("flex flex-col", data.introGap === 20 && "gap-5")}>
             {data.intro.map((p) => (
-              <p key={p.slice(0, 32)} className="gg-t-intro text-[var(--gg-ink)]">
+              <p key={p.slice(0, 32)} className="hr-t-intro text-[var(--hr-ink)]">
                 {p}
               </p>
             ))}
@@ -105,8 +105,8 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               <li
                 key={c}
                 className={cn(
-                  "gg-t-credits text-[var(--gg-muted)]",
-                  data.creditSize === "md" && "gg-t-credits-md",
+                  "hr-t-credits text-[var(--hr-muted)]",
+                  data.creditSize === "md" && "hr-t-credits-md",
                 )}
               >
                 {c}

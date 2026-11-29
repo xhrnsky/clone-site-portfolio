@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
  */
 export function Appear({ delay, className, children }: { delay: number; className?: string; children: ReactNode }) {
   return (
-    <span className={cn("gg-appear", className)} style={{ "--gg-appear-delay": `${delay}s` } as CSSProperties}>
+    <span className={cn("hr-appear", className)} style={{ "--hr-appear-delay": `${delay}s` } as CSSProperties}>
       {children}
     </span>
   );

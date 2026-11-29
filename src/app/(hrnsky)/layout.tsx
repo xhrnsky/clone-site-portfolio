@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/sites/hrnsky/site-header";
 
 export default function HrnskyLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="gg">
+    <div className="hr">
       <SiteHeader />
       {children}
       <RouteTransitionListener />

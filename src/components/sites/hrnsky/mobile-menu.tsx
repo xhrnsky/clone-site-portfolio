@@ -43,23 +43,23 @@ export function MobileMenu() {
   return (
     <div className="min-[810px]:hidden">
       <div
-        id="gg-mobile-menu"
-        className="gg-menu-overlay fixed inset-0 z-[3] overflow-hidden bg-black"
+        id="hr-mobile-menu"
+        className="hr-menu-overlay fixed inset-0 z-[3] overflow-hidden bg-black"
         data-open={open}
         aria-hidden={!open}
       >
-        <div className="gg-menu-content flex h-full flex-col items-center justify-center pb-[66px]">
+        <div className="hr-menu-content flex h-full flex-col items-center justify-center pb-[66px]">
           <ul className="flex flex-col items-center">
             {MENU_ITEMS.map((item) => (
               <li key={item.label}>
                 {isExternal(item.href) ? (
-                  <a href={item.href} className="gg-t-menu block text-white" tabIndex={open ? 0 : -1}>
+                  <a href={item.href} className="hr-t-menu block text-white" tabIndex={open ? 0 : -1}>
                     {item.label}
                   </a>
                 ) : (
                   <TransitionLink
                     href={item.href}
-                    className="gg-t-menu block text-white"
+                    className="hr-t-menu block text-white"
                     tabIndex={open ? 0 : -1}
                     onClick={() => setOpen(false)}
                   >
@@ -76,7 +76,7 @@ export function MobileMenu() {
                   href={social.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="gg-t-menu-social text-[#575757]"
+                  className="hr-t-menu-social text-[#575757]"
                   tabIndex={open ? 0 : -1}
                 >
                   {social.label}
@@ -91,7 +91,7 @@ export function MobileMenu() {
         type="button"
         aria-label={open ? "Close menu" : "Open menu"}
         aria-expanded={open}
-        aria-controls="gg-mobile-menu"
+        aria-controls="hr-mobile-menu"
         onClick={() => setOpen((v) => !v)}
         className="fixed bottom-4 left-1/2 z-[4] flex size-14 -translate-x-1/2 items-center justify-center rounded-[32px] bg-[#ededed]"
       >
