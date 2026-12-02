@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
-import { about, type ExperienceEntry } from "./data";
+import { LogoCarousel } from "@/components/logo-carousel/logo-carousel";
+import { about, PARTNER_LOGOS, type ExperienceEntry } from "./data";
 import { Appear, AppearWords } from "./appear";
 import { Em, HeroStatement } from "./hero-statement";
 import { WorkCard } from "./work-card";
@@ -104,6 +105,8 @@ export function AboutPage() {
               {p}
             </p>
           ))}
+          {/* Partner artwork is white, so it is drawn black and inset like the source's logos. */}
+          <LogoCarousel logos={PARTNER_LOGOS} className="mt-11" logoClassName="p-[12.5%] brightness-0" />
         </div>
       </section>
 

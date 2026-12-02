@@ -72,6 +72,19 @@ export const about = aboutJson as {
   nextImage: string;
 };
 
+/** Partner logos for the About carousel: white artwork on transparent 150×150 squares. */
+export const PARTNER_LOGOS: readonly { src: string; alt: string }[] = [
+  { file: "bp", alt: "BeerPort International" },
+  { file: "csob", alt: "ČSOB" },
+  { file: "denim", alt: "Denim" },
+  { file: "heineken", alt: "Heineken" },
+  { file: "illui", alt: "Illui Chocolaterie" },
+  { file: "jt", alt: "J&T" },
+  { file: "monly", alt: "Monly" },
+  { file: "scase", alt: "S-Case" },
+  { file: "sse", alt: "Stredoslovenská energetika" },
+].map(({ file, alt }) => ({ src: `/sites/hrnsky/images/partners/${file}.png`, alt }));
+
 export const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
 
 /** Main navigation (local routes only). */
